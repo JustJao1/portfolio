@@ -1,91 +1,98 @@
 %PDF-1.4
+%“Œ‹ž ReportLab Generated PDF document (opensource)
 1 0 obj
-<< /Type /Catalog /Pages 2 0 R >>
+<<
+/F1 2 0 R /F2 3 0 R
+>>
 endobj
 2 0 obj
-<< /Type /Pages /Count 1 /Kids [3 0 R] >>
+<<
+/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
+>>
 endobj
 3 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+<<
+/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
+>>
 endobj
 4 0 obj
-<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+<<
+/A <<
+/S /URI /Type /Action /URI (mailto:silva.joao.232334@gmail.com)
+>> /Border [ 0 0 0 ] /Rect [ 43 713.8898 178.2928 724.8898 ] /Subtype /Link /Type /Annot
+>>
 endobj
 5 0 obj
-<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+<<
+/A <<
+/S /URI /Type /Action /URI (https://github.com/JustJao1)
+>> /Border [ 0 0 0 ] /Rect [ 43 701.8898 159.8608 712.8898 ] /Subtype /Link /Type /Annot
+>>
 endobj
 6 0 obj
-<< /Length 5400 >>
+<<
+/A <<
+/S /URI /Type /Action /URI (https://justjao1.vercel.app)
+>> /Border [ 0 0 0 ] /Rect [ 167.6944 701.8898 276.5488 712.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+7 0 obj
+<<
+/Annots [ 4 0 R 5 0 R 6 0 R ] /Contents 11 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 10 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 
+  /Trans <<
+
+>> /Type /Page
+>>
+endobj
+8 0 obj
+<<
+/PageMode /UseNone /Pages 10 0 R /Type /Catalog
+>>
+endobj
+9 0 obj
+<<
+/Author (Jo\343o Victor da Silva) /CreationDate (D:20261201032249+00'00') /Creator (anonymous) /Keywords () /ModDate (D:20261201032249+00'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+  /Subject (unspecified) /Title (Jo\343o Victor da Silva | Desenvolvedor de Software J\372nior | Full Stack, Backend e Automa\347\343o) /Trapped /False
+>>
+endobj
+10 0 obj
+<<
+/Count 1 /Kids [ 7 0 R ] /Type /Pages
+>>
+endobj
+11 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 3832
+>>
 stream
-0.125 0.125 0.125 rg
-BT /F2 22 Tf 47 785.00 Td (Jo\343o Victor da Silva) Tj ET
-BT /F2 10.8 Tf 47 754.06 Td (Desenvolvedor de Software J\372nior | Full Stack, Backend e Automa\347\343o) Tj ET
-BT /F1 9.8 Tf 47 738.84 Td (S\343o Carlos, SP, Brasil | Remoto; presencial em S\343o Carlos e Campinas) Tj ET
-BT /F1 9.8 Tf 47 724.90 Td (silva.joao.232334@gmail.com | \(16\) 99169-0935) Tj ET
-BT /F1 9.8 Tf 47 710.95 Td (https://github.com/JustJao1 | https://justjao1.vercel.app) Tj ET
-BT /F2 12 Tf 47 687.01 Td (Resumo profissional) Tj ET
-BT /F1 10.1 Tf 47 668.77 Td (Desenvolvedor j\372nior com experi\352ncia pr\341tica em aplica\347\365es web, SaaS, Android e automa\347\343o. Desenvolvo e) Tj ET
-BT /F1 10.1 Tf 47 655.94 Td (mantenho interfaces, servi\347os de backend, APIs REST e bancos de dados. Utilizo IA como apoio \340) Tj ET
-BT /F1 10.1 Tf 47 643.11 Td (implementa\347\343o, depura\347\343o, revis\343o de c\363digo e testes. Interesse em desenvolvimento de software, qualidade) Tj ET
-BT /F1 10.1 Tf 47 630.28 Td (e sustenta\347\343o de sistemas.) Tj ET
-BT /F2 12 Tf 47 605.96 Td (Compet\352ncias t\351cnicas) Tj ET
-BT /F1 10.1 Tf 47 587.72 Td (Linguagens e frontend: TypeScript, JavaScript, Python, React, Next.js, HTML, CSS, Tailwind CSS) Tj ET
-BT /F1 10.1 Tf 47 573.39 Td (Backend e dados: Node.js, REST APIs, SQL, PostgreSQL/Supabase, SQLite, Cloudflare Workers) Tj ET
-BT /F1 10.1 Tf 47 559.06 Td (Qualidade e opera\347\365es: Testes unit\341rios, de integra\347\343o e funcionais, Playwright, unittest, debugging, logs, Git,) Tj ET
-BT /F1 10.1 Tf 47 546.24 Td (GitHub Actions, CI/CD, Docker Compose, Vercel) Tj ET
-BT /F1 10.1 Tf 47 531.91 Td (Outras ferramentas: Android, Gradle, Luau, automa\347\343o de navegador, Excel, documenta\347\343o t\351cnica) Tj ET
-BT /F2 12 Tf 47 507.58 Td (Experi\352ncia em projetos independentes) Tj ET
-BT /F2 10.8 Tf 47 485.34 Td (Meu Ritmo e Meu Ritmo App | SaaS e Android | 2026 | meuritmo.net) Tj ET
-BT /F1 10.1 Tf 47 470.13 Td (\225) Tj ET
-BT /F1 10.1 Tf 59 470.13 Td (Desenvolvi e publiquei plataforma de organiza\347\343o e finan\347as com React, TypeScript, Next.js, Supabase e) Tj ET
-BT /F1 10.1 Tf 59 457.30 Td (Cloudflare; implementei autentica\347\343o, permiss\365es e pagamentos Pix via Asaas.) Tj ET
-BT /F1 10.1 Tf 47 443.87 Td (\225) Tj ET
-BT /F1 10.1 Tf 59 443.87 Td (Criei m\363dulos de agenda, lembretes, controle de receitas e despesas, or\347amentos e espa\347os) Tj ET
-BT /F1 10.1 Tf 59 431.05 Td (compartilhados; implementei exporta\347\343o de dados e recursos administrativos.) Tj ET
-BT /F1 10.1 Tf 47 417.62 Td (\225) Tj ET
-BT /F1 10.1 Tf 59 417.62 Td (Publiquei vers\365es do APK Android com notas offline e alarmes nativos; investiguei problemas de interface e) Tj ET
-BT /F1 10.1 Tf 59 404.79 Td (notifica\347\365es, corrigi bugs e mantive atualiza\347\365es.) Tj ET
-BT /F1 10.1 Tf 47 391.36 Td (\225) Tj ET
-BT /F1 10.1 Tf 59 391.36 Td (Resultados de CI documentados: 392 testes Node.js e 12 testes Playwright aprovados.) Tj ET
-BT /F2 10.8 Tf 47 373.94 Td (Imovance e API Studio | Python, APIs e QA | 2026) Tj ET
-BT /F1 10.1 Tf 47 358.72 Td (\225) Tj ET
-BT /F1 10.1 Tf 59 358.72 Td (Desenvolvi prot\363tipos de gest\343o imobili\341ria e de requisi\347\365es REST com valida\347\343o JSON; 15 e 12 testes) Tj ET
-BT /F1 10.1 Tf 59 345.89 Td (aprovados, respectivamente, e 91% de cobertura no escopo medido do Imovance.) Tj ET
-BT /F2 10.8 Tf 47 328.47 Td (Traincore, Doc Intelligence e FlowEngine | Web e automa\347\343o | 2026) Tj ET
-BT /F1 10.1 Tf 47 313.25 Td (\225) Tj ET
-BT /F1 10.1 Tf 59 313.25 Td (Traincore \(beta\): implementei planejamento de treinos, biblioteca de exerc\355cios, cron\364metro e integra\347\343o) Tj ET
-BT /F1 10.1 Tf 59 300.42 Td (com IA.) Tj ET
-BT /F1 10.1 Tf 47 287.00 Td (\225) Tj ET
-BT /F1 10.1 Tf 59 287.00 Td (Doc Intelligence e FlowEngine: extra\347\343o de dados de PDF/XLSX e execu\347\343o de fluxos JSON condicionais.) Tj ET
-BT /F2 10.8 Tf 47 269.57 Td (Pulse Monitor, Freight Connect e LinkPilot | Prot\363tipos | 2026) Tj ET
-BT /F1 10.1 Tf 47 254.35 Td (\225) Tj ET
-BT /F1 10.1 Tf 59 254.35 Td (Pulse Monitor e Freight Connect: desenvolvi demonstra\347\365es de monitoramento HTTP, acompanhamento de) Tj ET
-BT /F1 10.1 Tf 59 241.53 Td (incidentes, busca de cargas e estimativas de custos.) Tj ET
-BT /F1 10.1 Tf 47 228.10 Td (\225) Tj ET
-BT /F1 10.1 Tf 59 228.10 Td (LinkPilot: prot\363tipo Windows para pesquisa de ofertas de afiliados, agendamento e logs de erros; automa\347\343o) Tj ET
-BT /F1 10.1 Tf 59 215.27 Td (de publica\347\343o ainda n\343o validada de ponta a ponta.) Tj ET
-BT /F1 10.1 Tf 47 201.85 Td (\225) Tj ET
-BT /F1 10.1 Tf 59 201.85 Td (Criei bots, automa\347\365es de navegador e planilhas para uma empresa privada e experimentos em Roblox) Tj ET
-BT /F1 10.1 Tf 59 189.02 Td (Studio com Luau.) Tj ET
-BT /F2 12 Tf 47 165.59 Td (Forma\347\343o acad\352mica) Tj ET
-BT /F1 10.1 Tf 47 147.35 Td (PUC-Campinas | Bacharelado em Engenharia de Software | Ingresso previsto: 2027) Tj ET
-BT /F1 10.1 Tf 47 133.03 Td (Ensino m\351dio | Conclus\343o prevista: 2026) Tj ET
-BT /F2 12 Tf 47 108.70 Td (Idiomas) Tj ET
-BT /F1 10.1 Tf 47 90.46 Td (Portugu\352s: nativo | Ingl\352s: intermedi\341rio \(leitura e escrita mais desenvolvidas que conversa\347\343o\)) Tj ET
-BT /F1 10.1 Tf 47 76.13 Td (Evid\352ncias t\351cnicas e resultados de CI: https://justjao1.vercel.app/#engineering) Tj ET
-endstream
+Gb!;i>BAQ-&q9SYi67TFPB9uqpIkC(*61'^:>3:Ag@W37&.-Ht8:gk.`U3<<++Uq"[[]r32:Q0"M&i"r=>'<]$eV_#rPrXP9af-j27Cff30rT.j/M/8`4*bTXK1k/YnQ#7@Z.afj$fR=)VICr>B4mfT)"K`q(@Na,drT:^lS.aK5gEbIMN&En`)=[HklkQl7&?Y;&jaD#oCp`BC!lQgY(LgJ*%EbG-!RlfFF4g=!Xk38I^gJs5dm>d3t#:+MP>)f7*%eiOfUcq;QlsJlaq_n'pGdH?OKjrT9&l9>5,?olh2AgqZ]h[TP2b'g&MDZQuk68@o&.jn`QsgmH%'/^V,(s(Ft%J@"%>5d)4T$P_X<HLY%kHG1c.hg)5TZncBUGWr#YXms(^rl/>K@WuX@=)Y?:P40P/#W`@+Ai2+%,+l3ci+LV39\!dU.=Z^17;g6?VghohRQS&KMP_K1[9i*I=d`F:\nI<VW$X35M0r!]@jNC:BlZc&Y2mlaRi?%T`O;,C(@dq<e@a\9dW!Wo2H5\P>e$Rb(\P8gkXLaZC!C]ngNus,-%<'JBjN+I1q-RqD*_i=054;RP1EDh[u8=n7RL_M7s:iG-E\"M4,A!1%?\'O)0.C/cq<DGT)YEc6$Z4';.q_'?T@$39.NT(0_s!h]O3sIm7iH)D()qnWiEfu5G)q<f1ZSRkAQhn]qrTnPcT=[Y<TVM+-ARI.E`%"WX_`K1%MG*-s6oRo'8or_g&.XJXn?6dg;<Arro.+6+m`O8rOdrYZ)\6rI]?f=Vf#Jh0@92V@Zo\`0Ak2(F@>83Sn1N(kuhAelpeG>:Pig.MHg/dRSUt-OK1]=AACHZ'LG.W*SFk*;=5S_r-N1@?BiL@ZoVpJSS3i6rHUYD3!U)ML_D]djitM/kf(YYSoq$R8(C!5t@0":tU[]PCdEqdnlWQRr&5$=j+MB8,lM)%!7lrL6sk7ZrF->6YYNu>#&eSC336e-Kj/<=.mEtTc6'rG\1%rDlus#hd;A_"&&0;QKdlic=eP><+CAU4Qh3fU3V0<3sTk%=p^5+C)sONdr=3l;6#Cc3%q;%'s(@R'8B,,`i;N%7jH]Wf8Flp?u\lJfCLa]lY1q]L/Y2)Io/A=2Fa"_27bgg/S$Au`Jsd(^0C7c[6j!A;aYW//^UhadnNA@gR)0\0;Z"2/S,olX'?<7d$h&'nrK2sXn-onJhiZ-kclo[4'pi&REMET.]-5iH#8sfS[?mdm\B-VZh6VSX:[#,!KT89*%BHsGJ'G'FN2J24$=,U"6$+TQtS)K*o-V^T+r<AP#hujWOHtEqdI#1;r*9CKmq?]$8;?6HVicEN`:KJs7?eT]c=j[c^=;$1G@.W8$BS[q?<!WP/t[C?rb\p<rUie&f(D<7E0Z?IZKTH,RSM%r$s=>2kj>/aY\bD;,bjKX^P#*EGu(K?fn*)VR\.=@L,.'q2req)*&1DrN(XnnZU[j_I/NX.OI5g(tbLjE?tnGP['V;PiMl]:H/\9KnGf[*<i.[:E(<)LlufRc#7Y!k@_nLGHa.ar&9H5cML0hS*=#X7?EG\lLgcaPogV**3e)j^Dq\O%JjQj5n.\2oVTK0H?jpfq&0Ec/[S#9ld7&4'tAPg]kp;&Z]UhPOuU8$j"HCT'TI.29M4"S*anlR/GR*!,\`R^>^b5N#).J)1EP8]Q?:Da3`qOnrDsM5TO>Y_d\\unNk<Eop<?S>SJ\r@Mr^mRcm._RJUZ,bYK9eJ[bF<R0FbL<VF5:c&>)r`VUg]9cR5lE@^!$g2:<#$$k6CoStAud?Mqa1/S.*GoK?9FZKS!t$jAa._&$+*K)U`2Ra0RD%"?]()sh-AgC4BpZs\kM;F*pP3o4nT?.sdq+L(bld*'@6X5^T`'^\q.D2l,&iZ1ENE3rk-PFR,;(qOUM;amTN(21H%G(`3-BZ^98?(Sl*>+3DZR\eu<$GC1crC_i-X)4o#`A*kD7KGlC`(kh3i22V+".JqdRW5Pal,ZbTYD5)`[,H*P;Xh9c2$a7f'KU#."1TS(_]M.b3BX`k;:A:pj=$&+O%C>$q`'V]PD@>`jKQ93D9K<.LS#S@*L;Z$`=5jA,ZFJG8h*FZ71N*WTR`3%N%<Ofi:PS8X!u7F+^6nW9;u?0?WXTr6M+6(]T@AXJn^;>^_N,lkBEg%E&u1g*\&=/fJmc\0*C[E<ea)pn?Ol$Gfa_IWT%u=AD?L_B'aCWgYI/GE(AM9p7=(ncc'OqTO$@NY@#t$n;+Uh\D7nKC!OnniTfA'Y(P+'hV*"D(9g@\kH%^3efuo6@Zm3hPZ+r]g:>aDV\aMc-M9&mfAaiK>N=C]llmaJTt<'oAjb<u1PX-:YSJY9`r2sU\>*5R0+!JPgO!'!mZToM?8oF[iFHA6\@h66l0lo/*7uSnVj];1[FP4>&9p2F12u..3Q\mNHIX,>WX\XVCbd=aA;@G^4j/`r@[e8feB>?S1eD6c=2+3fq9:c(3`8\liMH`_pO4r?#J>"=31#-.(n=<t-ZN,#&c-gaA`rO*I\ZMqn8/3.gr`TA'X*8c4Yps-qP:I1&/1Z,`?5hASo4<Ic_lNL]_=_)*`Io?RP\qqk5*XPhN!'\q$5E/#%+._I]E*m6UE`JAoi:pAGkpl?*R?6lYWU3*j.df,'!Sk6GbOMWL,B=)G.1mKkh9>0f0U[$='fo_Z_,!E#$MY(FOMm$,[=EGo98t9:ZVM3<"1T;A@V#h9'e&A#BT3hrNeg<B9AEV$7=(5-W/eYPZPfh:ET03XLYuI@>fE-P,\<YOhorhV/h[VWdD?FN1Y:A#.7]amSCbc6t0aG_sbm:\Z3u68A6^#afT)^gqcW"[UjPr'-I@eFBSH0I;JqXkA,Si2LVH&TIoconU,cMkcR\h8COUZ;7g+q]mr8NkXrl7lQMPCtp"FK%P_@Ih^uiI8tO>S(DT(s*-L!A*?\d"&#,IEI+'4%kt%Y^5@u7A:/[Zka<:>NC)WMX2`Q'"hl=eiOJ,";0(2I.WB?oWEnHBdddFsQ_H$R690;#pl:[_Dg3nmQ18n]Y'Si()lC3?6bGD8UWV8<&t"<miF1*0KFdI:[e8Y,T%lXa:m[L@/IH-l&7qtSs3&8eF'U?*X]Jp1j*5qR+6%#_^WO/@!DeF'O%J=8Qr*OE?V("PU_'&A2"g?07nVlZnB"-UUJdINQf5tYd\^&8*]nF+T-WAZ9r79A#?/A1Ni3!D2O-NA+*a31cfh6+<5SAcZJ)ZuL-MdqAJ1V#_[!<A4Qe$tJIQ0PWSPTgUSOA(m"8A7Ug26i4]OO!l^<9)URq81E-oeZmCb^6C5])efk984?P6ZakF3k7\gVBhbaQRp/9X\g0AOUQFIkTWY3g3EAKhh+UH5u/MI:UU,_'20Bo:s5ke[Y]BEOn$A;.Rb*5>f_a*Os-^e7noBRdeg0CVh71!.DP1G6d(6`CZBHg(1Ag0j#`F8*]2(DJom9,tuA/q$iS*r44hrE]lE`gFIp-_E>(Q)6Ao2aA(XHS'Eso:W@k&KG+-q<dabeHPs1#5eqI]qXa3Pq8j&0EA0W=/?Bop#>HT(i7sY^B7qI?=0$TF"Jrckc2=O<s^_$F)<ki?-IJ>%IZfSn6VA;LPK4DF(5VrYgArN'P3^l^$[^`mKW'`)r]WXdtpU,qiJX!JKEQR]$:A\0ppR=#E(7jhWib]qVf>OUQDLD29#^8pJNRQ:(=DpGqZ2P6Vh=2CO,4f4ReIhDW]m^YN)IB_hhD[3?IdqC?ZW&:Hp^U%8iAP%-Jsf\:(pBlGaEm?%Z^f'a\#"Kq-+8Z22n)j->)$blu7*3Y0$Q\TA^@B+U<_EFe>7n-iOoo(m\=mL-d#kknehSRBe^6oeIgYBBPg:,u,Q~>endstream
 endobj
 xref
-0 7
+0 12
 0000000000 65535 f 
-0000000009 00000 n 
-0000000058 00000 n 
-0000000115 00000 n 
-0000000257 00000 n 
-0000000354 00000 n 
-0000000456 00000 n 
+0000000061 00000 n 
+0000000102 00000 n 
+0000000209 00000 n 
+0000000321 00000 n 
+0000000501 00000 n 
+0000000674 00000 n 
+0000000853 00000 n 
+0000001088 00000 n 
+0000001157 00000 n 
+0000001525 00000 n 
+0000001585 00000 n 
 trailer
-<< /Size 7 /Root 1 0 R >>
+<<
+/ID 
+[<bc5512dbd79905efad1601c924843d91><bc5512dbd79905efad1601c924843d91>]
+% ReportLab generated PDF document -- digest (opensource)
+
+/Info 9 0 R
+/Root 8 0 R
+/Size 12
+>>
 startxref
-5907
+5509
 %%EOF
