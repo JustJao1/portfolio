@@ -17,18 +17,136 @@ for n,f in [('Lato','Lato-Regular.ttf'),('LatoBold','Lato-Bold.ttf'),('LatoHeavy
     pdfmetrics.registerFont(TTFont(n,str(font_dir/f)))
 pdfmetrics.registerFontFamily('Lato',normal='Lato',bold='LatoBold')
 D={
-'PT': dict(title='Desenvolvedor de Software Júnior | Full Stack, Backend e Automação',location='São Carlos, SP, Brasil | Remoto; presencial em São Carlos e Campinas',phone='(16) 99169-0935',summary='Desenvolvedor de software júnior com experiência prática em aplicações web, SaaS, APIs REST e automação. Desenvolvo interfaces e serviços de backend, com autenticação, controle de acesso, pagamentos e bancos de dados. Atuo com testes, depuração, publicação e manutenção de aplicações. Utilizo IA como apoio à implementação, revisão de código e testes.',heads=['Resumo profissional','Competências técnicas','Experiência em projetos independentes','Formação acadêmica','Idiomas'],skills=[('Linguagens','TypeScript, JavaScript, Python'),('Backend e dados','Node.js, REST APIs, Webhooks, SQL, PostgreSQL, Supabase, SQLite, Cloudflare Workers'),('Frontend','React, Next.js, HTML, CSS, Tailwind CSS'),('Qualidade e entrega','Testes unitários, de integração e funcionais, Playwright, unittest, debugging, logs, Git, GitHub Actions, CI/CD, Docker Compose, Vercel'),('Outras ferramentas','Android, Gradle, Luau, automação de navegador, Excel, documentação técnica')],projects=[('Meu Ritmo e Meu Ritmo App','SaaS e Android · 2026 · <link href="https://meuritmo.net" color="#1B6570">meuritmo.net</link>',['Publiquei uma plataforma de organização e finanças com React, TypeScript, Next.js, Supabase e Cloudflare; implementei autenticação, permissões e pagamentos Pix via Asaas com webhooks.','Criei módulos de agenda, lembretes, receitas, despesas, orçamentos, espaços compartilhados, exportação de dados e administração.','Publiquei versões do APK Android com notas offline e alarmes nativos; investiguei falhas de interface e notificações, corrigi bugs e mantive atualizações.','CI documentada: <b>392 testes Node.js e 12 testes Playwright aprovados.</b>']),('Imovance e API Studio','Python, APIs e QA · 2026',['Implementei protótipos de gestão imobiliária e requisições REST com validação JSON: <b>15 e 12 testes aprovados</b>, respectivamente, e <b>91% de cobertura</b> no escopo medido do Imovance.']),('Traincore, Doc Intelligence e FlowEngine','Web e automação · 2026',['Traincore (beta): planejamento de treinos, biblioteca de exercícios, cronômetro e integração com IA.','Doc Intelligence e FlowEngine: extração de dados de PDF/XLSX e execução de fluxos JSON condicionais.']),('Pulse Monitor, Freight Connect e LinkPilot','Protótipos · 2026',['Pulse Monitor e Freight Connect: monitoramento HTTP, incidentes, busca de cargas e estimativas de custos.','LinkPilot: protótipo Windows para busca de ofertas de afiliados, agendamento e logs de erros; automação de publicação ainda não validada de ponta a ponta.','Criei bots, automações de navegador e planilhas para uma empresa privada e experimentos em Roblox Studio com Luau.'])],edu=['<b>PUC-Campinas</b> | Bacharelado em Engenharia de Software | Aprovado; ingresso previsto em 2027','Ensino médio | 3º ano; conclusão prevista em 2026'],lang='Português: nativo | Inglês: intermediário (leitura e escrita mais desenvolvidas que conversação)',evidence='Evidências técnicas e resultados de CI'),
-'EN': dict(title='Junior Software Developer | Full Stack, Backend & Automation',location='São Carlos, SP, Brazil | Remote; on-site in São Carlos and Campinas',phone='+55 16 99169-0935',summary='Junior software developer with hands-on experience building web applications, SaaS products, REST APIs and automation tools. I develop user interfaces and backend services, including authentication, access control, payment integrations and database-backed features. I work on testing, debugging, deployment and maintenance, using AI-assisted tools for implementation, code review and testing.',heads=['Professional Summary','Technical Skills','Independent Project Experience','Education','Languages'],skills=[('Languages','TypeScript, JavaScript, Python'),('Backend & data','Node.js, REST APIs, Webhooks, SQL, PostgreSQL, Supabase, SQLite, Cloudflare Workers'),('Frontend','React, Next.js, HTML, CSS, Tailwind CSS'),('Quality & delivery','Unit, integration and functional testing, Playwright, unittest, debugging, logs, Git, GitHub Actions, CI/CD, Docker Compose, Vercel'),('Other tools','Android, Gradle, Luau, browser automation, Excel, technical documentation')],projects=[('Meu Ritmo & Meu Ritmo App','SaaS and Android · 2026 · <link href="https://meuritmo.net" color="#1B6570">meuritmo.net</link>',['Released a personal planning and finance platform using React, TypeScript, Next.js, Supabase and Cloudflare; implemented authentication, access control and Asaas Pix payments with webhooks.','Built scheduling, reminders, income and expense tracking, budgets, shared workspaces, data export and administration features.','Released Android APK versions with offline notes and native alarms; investigated UI and notification issues, fixed bugs and maintained updates.','Documented CI results: <b>392 Node.js tests and 12 Playwright tests passed.</b>']),('Imovance & API Studio','Python, APIs and QA · 2026',['Built property management and REST request prototypes with JSON validation: <b>15 and 12 tests passed</b>, respectively, with <b>91% coverage</b> in the measured Imovance scope.']),('Traincore, Doc Intelligence & FlowEngine','Web and automation · 2026',['Traincore (beta): workout planning, exercise library, rest timer and AI integration.','Doc Intelligence and FlowEngine: PDF/XLSX data extraction and conditional JSON workflow execution.']),('Pulse Monitor, Freight Connect & LinkPilot','Prototypes · 2026',['Pulse Monitor and Freight Connect: HTTP monitoring, incident tracking, freight search and cost estimation.','LinkPilot: Windows prototype for affiliate offer discovery, scheduling and error logging; publishing automation has not been validated end to end.','Created bots, browser and spreadsheet automations for a private business, and Roblox Studio experiments using Luau.'])],edu=['<b>PUC-Campinas</b> | Bachelor’s in Software Engineering | Admitted; expected entry in 2027','High school | Final year; expected completion in 2026'],lang='Portuguese: native | English: intermediate (reading and writing stronger than speaking)',evidence='Technical evidence and CI results')}
-# Keep the resume focused on a single published product and transferable skills.
-D['PT'].update(title='Desenvolvedor de Software Júnior | Full Stack',summary='Desenvolvedor de software júnior com experiência prática no desenvolvimento e manutenção de um SaaS próprio. Trabalho com aplicações web, APIs REST, bancos de dados, autenticação e integrações de pagamento. Uso IA como apoio à implementação, revisão de código e testes.',location='São Carlos, SP, Brasil | Remoto ou presencial em São Carlos e Campinas',skills=[('Linguagens','TypeScript, JavaScript, Python, SQL'),('Frontend','React, Next.js, HTML, CSS, Tailwind CSS'),('Backend e dados','Node.js, REST APIs, webhooks, PostgreSQL, Supabase'),('Qualidade e entrega','Git, GitHub Actions, Playwright, testes funcionais, depuração, Vercel, Cloudflare')],projects=[('Meu Ritmo e Meu Ritmo App','Projeto independente publicado · 2026 · <link href="https://meuritmo.net" color="#1B6570">meuritmo.net</link>',['Desenvolvimento e manutenção de plataforma web de organização pessoal e finanças com React, Next.js, TypeScript e Supabase.','Implementação de autenticação, permissões, pagamentos Pix via Asaas e integração de webhooks.','Desenvolvimento de agenda, lembretes, receitas, despesas, orçamentos, espaços compartilhados e exportação de dados.','Publicação e atualização de APK Android complementar com notas offline e alarmes nativos.','Investigação de falhas, correção de bugs e testes automatizados e funcionais.'])],lang='Português: nativo | Inglês: intermediário')
-D['EN'].update(title='Junior Software Developer | Full Stack',summary='Junior software developer with hands-on experience building and maintaining an independently developed SaaS product. I work with web applications, REST APIs, databases, authentication and payment integrations. I use AI-assisted tools for implementation, code review and testing.',location='São Carlos, SP, Brazil | Remote or on-site in São Carlos and Campinas',skills=[('Languages','TypeScript, JavaScript, Python, SQL'),('Frontend','React, Next.js, HTML, CSS, Tailwind CSS'),('Backend & data','Node.js, REST APIs, webhooks, PostgreSQL, Supabase'),('Quality & delivery','Git, GitHub Actions, Playwright, functional testing, debugging, Vercel, Cloudflare')],projects=[('Meu Ritmo & Meu Ritmo App','Independent released product · 2026 · <link href="https://meuritmo.net" color="#1B6570">meuritmo.net</link>',['Built and maintained a personal planning and finance web platform with React, Next.js, TypeScript and Supabase.','Implemented authentication, permissions, Asaas Pix payment integration and webhooks.','Developed scheduling, reminders, income and expense tracking, budgets, shared spaces and data export.','Released and maintained a companion Android APK with offline notes and native alarms.','Investigated defects, fixed bugs and worked with automated and functional testing.'])],lang='Portuguese: native | English: intermediate')
+  "PT": {
+    "title": "Desenvolvedor de Software Júnior | Full Stack",
+    "location": "Brasil | Remoto ou presencial em Campinas, SP",
+    "phone": "(16) 99169-0935",
+    "summary": "Desenvolvedor júnior e responsável por um SaaS próprio, com experiência prática em desenvolvimento web, APIs REST, bancos de dados e integrações. Atuo da implementação à publicação, com testes, depuração e manutenção. Uso IA como ferramenta de apoio ao desenvolvimento e à revisão de código.",
+    "heads": [
+      "Resumo profissional",
+      "Competências técnicas",
+      "Experiência em projetos independentes",
+      "Formação acadêmica",
+      "Idiomas"
+    ],
+    "skills": [
+      [
+        "Linguagens",
+        "TypeScript, JavaScript, Python, SQL"
+      ],
+      [
+        "Frontend",
+        "React, Next.js, HTML, CSS, Tailwind CSS"
+      ],
+      [
+        "Backend e dados",
+        "Node.js, APIs REST, webhooks, Supabase Auth/Storage, Cloudflare Workers, D1 (SQLite)"
+      ],
+      [
+        "Qualidade e infraestrutura",
+        "Git, GitHub Actions, CI/CD, Node Test Runner, Playwright, Docker Compose, Vercel"
+      ],
+      [
+        "Android",
+        "Gradle, distribuição de APK, armazenamento local"
+      ]
+    ],
+    "projects": [
+      [
+        "Meu Ritmo — produto SaaS",
+        "Desenvolvimento e manutenção · 2026 · <link href=\"https://meuritmo.net\" color=\"#1B6570\">meuritmo.net</link>",
+        [
+          "Desenvolvi uma aplicação web de organização pessoal e finanças com React, Next.js, TypeScript, Cloudflare Workers e D1.",
+          "Integrei autenticação Supabase, controle de acesso, sessões e armazenamento; implementei pagamentos Pix via Asaas com webhook autenticado e ativação após confirmação da cobrança.",
+          "Implementei agenda, rotinas, lembretes, orçamento, receitas e despesas, espaços compartilhados, cupons, exportação e administração.",
+          "Automatizei verificações de código, build e testes em CI. Registro de 28/11/2026: <b>392 testes Node e 12 testes Playwright aprovados</b> (desktop e mobile); 71,92% de cobertura de linhas no escopo instrumentado.",
+          "Realizei manutenção, depuração e correções; documentei arquitetura, decisões técnicas e limites de validação."
+        ]
+      ],
+      [
+        "Meu Ritmo App — Android",
+        "Aplicativo complementar · 2026 · <link href=\"https://meuritmo.net/download\" color=\"#1B6570\">meuritmo.net/download</link>",
+        [
+          "Publiquei e mantive versões do APK, com módulo de notas offline e alarmes nativos, acesso à plataforma web e fluxo de atualização."
+        ]
+      ]
+    ],
+    "edu": [
+      "<b>PUC-Campinas</b> | Engenharia de Software | Aprovado; ingresso previsto em 2027",
+      "Ensino médio | Conclusão prevista em 2026"
+    ],
+    "lang": "Português: nativo | Inglês: intermediário",
+    "evidence": "Código, arquitetura e evidências de CI"
+  },
+  "EN": {
+    "title": "Junior Software Developer | Full Stack",
+    "location": "Brazil | Remote or on-site in Campinas, SP",
+    "phone": "+55 16 99169-0935",
+    "summary": "Junior software developer and maintainer of an independent SaaS product, with hands-on experience in web development, REST APIs, databases and integrations. I work across implementation, deployment, testing, debugging and maintenance. I use AI tools to support development and code review.",
+    "heads": [
+      "Professional Summary",
+      "Technical Skills",
+      "Independent Project Experience",
+      "Education",
+      "Languages"
+    ],
+    "skills": [
+      [
+        "Languages",
+        "TypeScript, JavaScript, Python, SQL"
+      ],
+      [
+        "Frontend",
+        "React, Next.js, HTML, CSS, Tailwind CSS"
+      ],
+      [
+        "Backend & data",
+        "Node.js, REST APIs, webhooks, Supabase Auth/Storage, Cloudflare Workers, D1 (SQLite)"
+      ],
+      [
+        "Quality & infrastructure",
+        "Git, GitHub Actions, CI/CD, Node Test Runner, Playwright, Docker Compose, Vercel"
+      ],
+      [
+        "Android",
+        "Gradle, APK distribution, local storage"
+      ]
+    ],
+    "projects": [
+      [
+        "Meu Ritmo — SaaS product",
+        "Development and maintenance · 2026 · <link href=\"https://meuritmo.net\" color=\"#1B6570\">meuritmo.net</link>",
+        [
+          "Built a personal planning and finance web application using React, Next.js, TypeScript, Cloudflare Workers and D1.",
+          "Integrated Supabase authentication, access control, sessions and storage; implemented Asaas Pix payments with authenticated webhooks and access activation after confirmed settlement.",
+          "Developed scheduling, routines, reminders, budgets, income and expense tracking, shared spaces, coupons, data export and administration.",
+          "Automated code checks, builds and CI tests. November 28, 2026 snapshot: <b>392 Node tests and 12 Playwright tests passed</b> (desktop and mobile); 71.92% line coverage in the instrumented scope.",
+          "Maintained the application, investigated defects and documented architecture, technical decisions and validation limits."
+        ]
+      ],
+      [
+        "Meu Ritmo App — Android",
+        "Companion application · 2026 · <link href=\"https://meuritmo.net/download\" color=\"#1B6570\">meuritmo.net/download</link>",
+        [
+          "Released and maintained APK builds with an offline notes and native alarms module, access to the web platform and an update flow."
+        ]
+      ]
+    ],
+    "edu": [
+      "<b>PUC-Campinas</b> | Software Engineering | Admitted; expected entry in 2027",
+      "High school | Expected completion in 2026"
+    ],
+    "lang": "Portuguese: native | English: intermediate",
+    "evidence": "Source code, architecture and CI evidence"
+  }
+}
 
 W,H=A4
 ink='#222F39'; teal='#174A55'; muted='#40515A'; rule='#C9D9DC'; gold='#B9995E'
-def build(lang, d, size=11.5, leading=16, secgap=17, pgap=8):
+def build(lang, d, size=10.6, leading=13.7, secgap=12, pgap=8):
     out=Path(__file__).resolve().parent.parent/('Joao_Victor_Curriculo_PT.pdf' if lang=='PT' else 'Joao_Victor_Resume_EN.pdf')
     c=canvas.Canvas(str(out),pagesize=A4,invariant=1); c.setTitle('João Victor da Silva | '+('Currículo' if lang=='PT' else 'Resume')); c.setAuthor('João Victor da Silva')
-    m=44; width=W-2*m; y=H-42
+    m=42; width=W-2*m; y=H-36
     def par(s, font='Lato', fs=size, ld=leading, color=ink, indent=0, gap=0):
         nonlocal y
         p=Paragraph(s,ParagraphStyle('x',fontName=font,fontSize=fs,leading=ld,textColor=HexColor(color),splitLongWords=0,spaceAfter=0))
@@ -36,7 +154,7 @@ def build(lang, d, size=11.5, leading=16, secgap=17, pgap=8):
     def section(s):
         nonlocal y
         y-=secgap
-        par(escape(s),'LatoHeavy',12.2,15,teal)
+        par(escape(s),'LatoHeavy',12.0,14.5,teal)
         y-=2; c.setStrokeColor(HexColor(rule));c.setLineWidth(.7);c.line(m,y,W-m,y);y-=5
     c.setFillColor(HexColor(teal));c.rect(m,y-3,width,3,fill=1,stroke=0);c.setFillColor(HexColor(gold));c.rect(m,y-3,45,3,fill=1,stroke=0);y-=11
     par('João Victor da Silva','LatoHeavy',28,34,teal,gap=5)
@@ -49,14 +167,14 @@ def build(lang, d, size=11.5, leading=16, secgap=17, pgap=8):
     section(d['heads'][2])
     for i,(name,meta,bullets) in enumerate(d['projects']):
         if i:y-=pgap
-        par('<b>'+escape(name)+'</b> <font color="#40515A" size="9.6"> | '+meta+'</font>',fs=12,ld=16,color=teal,gap=5)
+        par('<b>'+escape(name)+'</b> <font color="#40515A" size="9.6"> | '+meta+'</font>',fs=11.1,ld=14.5,color=teal,gap=4)
         for b in bullets:
-            c.setFillColor(HexColor(teal));c.circle(m+2,y-7,1.15,fill=1,stroke=0);par(b,indent=11,gap=5)
+            c.setFillColor(HexColor(teal));c.circle(m+2,y-7,1.15,fill=1,stroke=0);par(b,indent=11,gap=3)
     section(d['heads'][3])
     for e in d['edu']:par(e,gap=1)
     section(d['heads'][4]);par(escape(d['lang']),gap=2)
     par(escape(d['evidence'])+': <link href="https://justjao1.vercel.app/#engineering" color="#1B6570">justjao1.vercel.app/#engineering</link>',fs=9.8,ld=12.5,color=muted)
     print(lang,'bottom',y,'font',size,'leading',leading)
-    assert y>=18, f'{lang} content overflows the page: {y}'
+    assert y>=30, f'{lang} content overflows the page: {y}'
     c.showPage();c.save()
 for lang,d in D.items():build(lang,d)
