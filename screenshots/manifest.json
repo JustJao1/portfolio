@@ -7,9 +7,15 @@
   },
   {
     "id": "mobile",
-    "url": "https://meuritmo.net/app",
+    "url": "https://meuritmo.net/download",
     "status": "captured",
     "title": "Meu Ritmo · Seu dia em boa companhia"
+  },
+  {
+    "id": "forma",
+    "url": "https://forma-training-three.vercel.app/",
+    "status": "captured",
+    "title": "Traincore — Treinos e bem-estar"
   },
   {
     "id": "imovance",
