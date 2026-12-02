@@ -46,3 +46,23 @@ test('scroll indicator follows visible sections in both directions',async({page}
  await page.evaluate(()=>window.scrollTo({top:0,behavior:'instant'}));
  await expect(page.locator('.nav a[aria-current="location"]')).toHaveCount(0);
 });
+
+test('navigation follows document order and the header spans the viewport in both themes',async({page})=>{
+ const order=await page.evaluate(()=>{
+  const links=[...document.querySelectorAll('.nav a[href^="#"]')].map(a=>a.hash.slice(1));
+  const sections=[...document.querySelectorAll('main section[id]')].map(s=>s.id).filter(id=>links.includes(id));
+  return {links,sections};
+ });
+ expect(order.links).toEqual(order.sections);
+ expect(order.links).toEqual(['work','cases','about','engineering','contact']);
+ for(const theme of ['dark','light']){
+  await expect(page.locator('html')).toHaveAttribute('data-theme',theme);
+  const background=await page.evaluate(()=>{
+   const header=document.querySelector('header'),pseudo=getComputedStyle(header,'::before');
+   return {header:getComputedStyle(header).backgroundColor,pseudo:pseudo.backgroundColor,width:parseFloat(pseudo.width),viewport:innerWidth};
+  });
+  expect(background.pseudo).toBe(background.header);
+  expect(background.width).toBeGreaterThanOrEqual(background.viewport-1);
+  if(theme==='dark')await page.locator('#themeControl').click();
+ }
+});
