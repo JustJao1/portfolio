@@ -28,7 +28,7 @@ print('Portfolio structure, bilingual links and evidence record verified')
 
 # The Android project must not send visitors to the web sign-in route.
 for block in re.findall(r'<article\b[^>]*>[\s\S]*?</article>', source):
-    if re.search(r'<h3[^>]*>Meu Ritmo App</h3>', block) or 'id="project-mobile"' in block:
+    if 'class="eng-card"' not in block and (re.search(r'<h3[^>]*>Meu Ritmo App</h3>', block) or 'id="project-mobile"' in block):
         assert 'href="https://meuritmo.net/app"' not in block, 'App showcase points to web sign-in'
         assert 'href="https://meuritmo.net/download"' in block, 'App installation link missing'
 

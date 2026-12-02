@@ -22,6 +22,8 @@ test('responsive layout, theme and project filters remain usable',async({page})=
   await expect(page.locator('html')).toHaveAttribute('data-theme','dark');
   await page.locator('#themeControl').click();
   await expect(page.locator('html')).toHaveAttribute('data-theme','light');
+  await page.locator('#experiments > summary').click();
+  await expect(page.locator('#experiments')).toHaveAttribute('open','');
   await page.locator('[data-filter=automation]').click();
   await expect(page.locator('[data-filter=automation]')).toHaveAttribute('aria-pressed','true');
   await expect(page.locator('[data-pinned=true]').first()).toBeVisible();
