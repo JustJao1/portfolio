@@ -1,0 +1,88 @@
+[
+  {
+    "id": "ritmo",
+    "mobile": {
+      "viewport": 390,
+      "document": 429,
+      "overflow": 39
+    },
+    "status": "review"
+  },
+  {
+    "id": "mobile",
+    "mobile": {
+      "viewport": 390,
+      "document": 390,
+      "overflow": 0
+    },
+    "status": "pass"
+  },
+  {
+    "id": "forma",
+    "mobile": {
+      "viewport": 390,
+      "document": 390,
+      "overflow": 0
+    },
+    "status": "pass"
+  },
+  {
+    "id": "imovance",
+    "mobile": {
+      "viewport": 390,
+      "document": 390,
+      "overflow": 0
+    },
+    "status": "pass"
+  },
+  {
+    "id": "doc",
+    "mobile": {
+      "viewport": 390,
+      "document": 390,
+      "overflow": 0
+    },
+    "status": "pass"
+  },
+  {
+    "id": "flow",
+    "mobile": {
+      "viewport": 390,
+      "document": 390,
+      "overflow": 0
+    },
+    "status": "pass"
+  },
+  {
+    "id": "pulse",
+    "mobile": {
+      "viewport": 390,
+      "document": 390,
+      "overflow": 0
+    },
+    "status": "pass"
+  },
+  {
+    "id": "freight",
+    "mobile": {
+      "viewport": 390,
+      "document": 390,
+      "overflow": 0
+    },
+    "status": "pass"
+  },
+  {
+    "id": "api",
+    "mobile": {
+      "viewport": 390,
+      "document": 390,
+      "overflow": 0
+    },
+    "status": "pass"
+  },
+  {
+    "id": "ritmo-workspace",
+    "status": "review",
+    "reason": "Locator.wait_for: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator(\".mr-workspace-editorial .mr-page-scene\") to be visible\n"
+  }
+]
