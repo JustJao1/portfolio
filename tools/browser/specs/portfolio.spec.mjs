@@ -34,3 +34,15 @@ test('responsive layout, theme and project filters remain usable',async({page})=
   await expect(page.locator('#engineering .eng-card').last()).toBeVisible();
   await page.screenshot({path:test.info().outputPath('engineering-section.png'),fullPage:true});
 });
+
+test('scroll indicator follows visible sections in both directions',async({page})=>{
+ await page.emulateMedia({reducedMotion:'reduce'});
+ const ids=await page.locator('.nav a[href^="#"]').evaluateAll(links=>links.map(a=>document.getElementById(a.hash.slice(1))).filter(Boolean).sort((a,b)=>a.getBoundingClientRect().top-b.getBoundingClientRect().top).map(el=>el.id));
+ for(const id of [...ids,...ids.slice().reverse()]){
+  await page.evaluate(id=>{const el=document.getElementById(id);const header=document.querySelector('header').getBoundingClientRect();window.scrollTo({top:scrollY+el.getBoundingClientRect().top-header.height-10,behavior:'instant'})},id);
+  await expect(page.locator('.nav a[aria-current="location"]')).toHaveCount(1);
+  await expect(page.locator('.nav a[aria-current="location"]')).toHaveAttribute('href','#'+id);
+ }
+ await page.evaluate(()=>window.scrollTo({top:0,behavior:'instant'}));
+ await expect(page.locator('.nav a[aria-current="location"]')).toHaveCount(0);
+});
