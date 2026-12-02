@@ -82,26 +82,8 @@
   },
   {
     "id": "ritmo-workspace",
-    "status": "pass",
-    "views": [
-      {
-        "area": "Agenda",
-        "heading": "Espaço para o que vem."
-      },
-      {
-        "area": "Gastos",
-        "heading": "Suas contas, às claras."
-      },
-      {
-        "area": "Notas",
-        "heading": "Ideias que ficam."
-      },
-      {
-        "area": "Rotina",
-        "heading": "Do seu jeito, todo dia."
-      }
-    ],
-    "scope": "anonymous demo, shared interface; not a real authenticated account"
+    "status": "review",
+    "reason": "Locator.wait_for: Timeout 15000ms exceeded.\nCall log:\n  - waiting for locator(\".mr-workspace-editorial .mr-page-scene\") to be visible\n"
   },
   {
     "id": "api-guide-navigation",
