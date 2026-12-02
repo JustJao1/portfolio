@@ -5,7 +5,8 @@ from playwright.sync_api import sync_playwright
 
 targets = {
     "ritmo": ("https://meuritmo.net", ("meu ritmo",)),
-    "mobile": ("https://meuritmo.net/app", ("meu ritmo", "android")),
+    "mobile": ("https://meuritmo.net/download", ("meu ritmo", "android")),
+    "forma": ("https://forma-training-three.vercel.app/", ("traincore",)),
     "imovance": ("https://imovel-em-dia-portfolio.vercel.app", ("imovance", "imóvel", "imovel")),
     "doc": ("https://portfolio-suite-jv.vercel.app/doc", ("doc intelligence",)),
     "flow": ("https://portfolio-suite-jv.vercel.app/flow", ("flowengine",)),
@@ -21,13 +22,24 @@ with sync_playwright() as p:
     for name, (url, markers) in targets.items():
         context = browser.new_context(viewport={"width": 1440, "height": 900}, device_scale_factor=1,
                                       locale="pt-BR", color_scheme="dark",
-                                      reduced_motion="reduce", accept_downloads=False)
+                                      reduced_motion="reduce", accept_downloads=False,
+                                      extra_http_headers={"DNT": "1"})
         page = context.new_page()
         try:
             response = page.goto(url, wait_until="domcontentloaded", timeout=45000)
             if not response or response.status >= 400:
                 raise RuntimeError("HTTP error")
-            page.wait_for_timeout(2200)
+            page.wait_for_timeout(1600)
+            # Explicitly decline optional tracking in this anonymous test session.
+            decline = page.get_by_role("button", name="Não permitir estatísticas", exact=True)
+            if decline.count() and decline.first.is_visible():
+                decline.first.click(timeout=3000)
+            else:
+                decline = page.get_by_role("button", name="Não permitir", exact=True)
+                if decline.count() and decline.first.is_visible():
+                    decline.first.click(timeout=3000)
+            page.wait_for_timeout(800)
+            page.evaluate("document.fonts.ready")
             body = page.locator("body").inner_text(timeout=10000).lower()
             title = page.title().lower()
             if not any(m in body or m in title for m in markers):
