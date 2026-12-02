@@ -1,216 +1,58 @@
 from reportlab.pdfgen import canvas
 from reportlab.lib.pagesizes import A4
 from reportlab.lib.colors import HexColor
-from reportlab.lib.utils import simpleSplit
-from reportlab.pdfbase.pdfmetrics import stringWidth
+from reportlab.pdfbase import pdfmetrics
+from reportlab.pdfbase.ttfonts import TTFont
+from reportlab.lib.styles import ParagraphStyle
+from reportlab.platypus import Paragraph
 from pathlib import Path
-W,H=A4
-PORT='https://justjao1.vercel.app/'; GH='https://github.com/JustJao1'; EMAIL='silva.joao.232334@gmail.com'
+from xml.sax.saxutils import escape
+import subprocess
+
+font_dir = Path('/usr/share/fonts/truetype/lato')
+if not all((font_dir / f'Lato-{weight}.ttf').is_file() for weight in ('Regular','Bold','Heavy')):
+    subprocess.run(['sudo','apt-get','update'],check=True)
+    subprocess.run(['sudo','apt-get','install','-y','fonts-lato'],check=True)
+for n,f in [('Lato','Lato-Regular.ttf'),('LatoBold','Lato-Bold.ttf'),('LatoHeavy','Lato-Heavy.ttf')]:
+    pdfmetrics.registerFont(TTFont(n,str(font_dir/f)))
+pdfmetrics.registerFontFamily('Lato',normal='Lato',bold='LatoBold')
 D={
-  "PT": {
-    "role": "Desenvolvedor de Software Júnior",
-    "location": "São Carlos, SP, Brasil",
-    "profile": "Desenvolvedor júnior com projetos independentes em aplicações web, SaaS, Android e automação. Utilizo IA no desenvolvimento, com foco em revisão de código, testes e validação de funcionalidades. Matrícula confirmada em Engenharia de Software para 2027.",
-    "sections": [
-      "Perfil profissional",
-      "Experiência prática e projetos",
-      "Competências técnicas",
-      "Formação e idiomas"
-    ],
-    "projects": [
-      [
-        "Meu Ritmo e Meu Ritmo App",
-        "SaaS / Android",
-        "Plataforma publicada de organização e finanças com React, TypeScript, Cloudflare, Supabase e Pix (Asaas). App Android com notas offline e alarmes nativos. CI: 392 testes Node e 12 Playwright aprovados.",
-        "meuritmo.net",
-        "https://meuritmo.net"
-      ],
-      [
-        "Imovance e API Studio",
-        "Python / QA",
-        "Gestão imobiliária demonstrativa e ferramenta de requisições REST com validação JSON. Suítes unitárias e de integração: 15 e 12 testes aprovados, respectivamente; Imovance com 91% de cobertura no escopo medido.",
-        "Evidências",
-        "https://justjao1.vercel.app/#engineering"
-      ],
-      [
-        "Traincore, Doc Intelligence e FlowEngine",
-        "Web / automação",
-        "Planejamento de treinos com assistência de IA, extração de dados de documentos e execução de fluxos JSON condicionais.",
-        "Portfólio",
-        "https://justjao1.vercel.app/#work"
-      ],
-      [
-        "Pulse Monitor e Freight Connect",
-        "Ferramentas web",
-        "Demonstrações de monitoramento HTTP, incidentes, busca de cargas e estimativa de custos de viagem.",
-        "Portfólio",
-        "https://justjao1.vercel.app/#work"
-      ],
-      [
-        "LinkPilot e automações independentes",
-        "Experimental",
-        "Protótipo Windows para pesquisa de ofertas de afiliados; bots, automações de navegador e planilhas, e experimentos com Roblox Studio (Luau).",
-        "GitHub",
-        "https://github.com/JustJao1/linkpilot"
-      ]
-    ],
-    "skills": [
-      [
-        "Front-end",
-        "TypeScript, JavaScript, React, Next.js, HTML, CSS"
-      ],
-      [
-        "Back-end",
-        "Python, Node.js, REST APIs, SQL, SQLite, Supabase, Cloudflare"
-      ],
-      [
-        "QA e DevOps nos projetos",
-        "Playwright, unittest, Docker Compose, Git, GitHub Actions, CI/CD, cobertura"
-      ],
-      [
-        "Outras ferramentas",
-        "Vercel, Gradle, Android, Luau, documentação técnica e ADRs"
-      ]
-    ],
-    "edu": [
-      [
-        "PUC-Campinas",
-        "Engenharia de Software | matrícula confirmada, ingresso em 2027."
-      ],
-      [
-        "Ensino médio",
-        "Conclusão prevista em 2026."
-      ],
-      [
-        "Idiomas",
-        "Português nativo; inglês intermediário."
-      ]
-    ],
-    "focus": "Evidências técnicas e resultados de CI: justjao1.vercel.app/#engineering"
-  },
-  "EN": {
-    "role": "Junior Software Developer",
-    "location": "São Carlos, SP, Brazil",
-    "profile": "Junior developer with independent projects in web applications, SaaS, Android and automation. I use AI-assisted development with an emphasis on code review, testing and feature validation. Enrolled in Software Engineering for 2027 entry.",
-    "sections": [
-      "Professional profile",
-      "Hands-on experience & projects",
-      "Technical skills",
-      "Education & languages"
-    ],
-    "projects": [
-      [
-        "Meu Ritmo & Meu Ritmo App",
-        "SaaS / Android",
-        "Released personal planning and finance platform using React, TypeScript, Cloudflare, Supabase and Pix (Asaas). Android app with offline notes and native alarms. CI: 392 Node and 12 Playwright tests passed.",
-        "meuritmo.net",
-        "https://meuritmo.net"
-      ],
-      [
-        "Imovance & API Studio",
-        "Python / QA",
-        "Property management demo and REST request tool with JSON assertions. Unit and integration suites: 15 and 12 tests passed, respectively; Imovance reached 91% coverage in the measured scope.",
-        "Evidence",
-        "https://justjao1.vercel.app/#engineering"
-      ],
-      [
-        "Traincore, Doc Intelligence & FlowEngine",
-        "Web / automation",
-        "Workout planning with AI assistance, document data extraction and conditional JSON workflow execution.",
-        "Portfolio",
-        "https://justjao1.vercel.app/#work"
-      ],
-      [
-        "Pulse Monitor & Freight Connect",
-        "Web tools",
-        "Demos for HTTP monitoring, incident handling, freight search and trip cost estimation.",
-        "Portfolio",
-        "https://justjao1.vercel.app/#work"
-      ],
-      [
-        "LinkPilot & independent automation",
-        "Experimental",
-        "Windows affiliate offer discovery prototype; bots, browser and spreadsheet automation, and Roblox Studio (Luau) experiments.",
-        "GitHub",
-        "https://github.com/JustJao1/linkpilot"
-      ]
-    ],
-    "skills": [
-      [
-        "Frontend",
-        "TypeScript, JavaScript, React, Next.js, HTML, CSS"
-      ],
-      [
-        "Backend",
-        "Python, Node.js, REST APIs, SQL, SQLite, Supabase, Cloudflare"
-      ],
-      [
-        "Project QA & DevOps",
-        "Playwright, unittest, Docker Compose, Git, GitHub Actions, CI/CD, coverage"
-      ],
-      [
-        "Other tools",
-        "Vercel, Gradle, Android, Luau, technical documentation and ADRs"
-      ]
-    ],
-    "edu": [
-      [
-        "PUC-Campinas",
-        "Software Engineering | enrolled for 2027 entry."
-      ],
-      [
-        "High school",
-        "Expected completion in 2026."
-      ],
-      [
-        "Languages",
-        "Native Portuguese; intermediate English."
-      ]
-    ],
-    "focus": "Technical evidence and CI results: justjao1.vercel.app/#engineering"
-  }
-}
-NAVY=HexColor('#163348'); TEAL=HexColor('#087e89'); TEXT=HexColor('#263440'); SUB=HexColor('#536575'); LINE=HexColor('#c7d6dc')
-for lang,d in D.items():
-    path=Path('Joao_Victor_Curriculo_PT.pdf' if lang=='PT' else 'Joao_Victor_Resume_EN.pdf')
-    c=canvas.Canvas(str(path),pagesize=A4,pageCompression=1,invariant=1); c.setTitle('João Victor da Silva | '+d['role']);c.setAuthor('João Victor da Silva')
-    M=42; R=W-M
-    c.setFillColor(NAVY);c.rect(0,H-121,W,121,fill=1,stroke=0);c.setFillColor(TEAL);c.rect(0,H-121,W,4,fill=1,stroke=0)
-    def draw(x,y,s,size=10.5,font='Helvetica',color=TEXT):
-        c.setFillColor(color);c.setFont(font,size);c.drawString(x,y,s)
-    def link(x,y,s,url,size=9.2,color=TEAL):
-        draw(x,y,s,size,color=color);c.linkURL(url,(x,y-2,x+stringWidth(s,'Helvetica',size),y+size+2),relative=0,thickness=0)
-    WHITE=HexColor('#ffffff'); PALE=HexColor('#e1e9ee')
-    draw(M,H-43,'João Victor da Silva',27,'Helvetica-Bold',WHITE);draw(M,H-65,d['role'],14.3,color=WHITE)
-    draw(M,H-84,d['location'],9.5,color=PALE);link(M+165,H-84,EMAIL,'mailto:'+EMAIL,9.5,PALE)
-    link(M,H-101,'justjao1.vercel.app',PORT,9.5,PALE);link(M+165,H-101,'github.com/JustJao1',GH,9.5,PALE)
-    y=H-143
-    def heading(s):
-        global y
-        draw(M,y,s,12.4,'Helvetica-Bold',TEAL);y-=7;c.setStrokeColor(LINE);c.setLineWidth(.6);c.line(M,y,R,y);y-=13
-    def para(s,size=11,lead=15):
-        global y
-        for line in simpleSplit(s,'Helvetica',size,R-M):draw(M,y,line,size);y-=lead
-    heading(d['sections'][0]);para(d['profile']);y-=14
-    heading(d['sections'][1])
-    for name,tag,desc,label,url in d['projects']:
-        draw(M,y,name,11.2,'Helvetica-Bold',NAVY);width=stringWidth(name,'Helvetica-Bold',11.2)
-        tag_x=M+width+9;tw=stringWidth(tag,'Helvetica',9.1)
-        lx=R-stringWidth(label or '','Helvetica',9.2)
-        if tag_x+tw+8<lx:draw(tag_x,y,tag,9.1,color=SUB)
-        if label:link(lx,y,label,url)
-        y-=16;para(desc,10.8,14);y-=8
-    y-=3;heading(d['sections'][2])
-    for k,v in d['skills']:
-        txt=k+': ';draw(M,y,txt,10,'Helvetica-Bold')
-        left=M+stringWidth(txt,'Helvetica-Bold',10)
-        lines=simpleSplit(v,'Helvetica',10,R-left)
-        for line in lines:
-            draw(left,y,line,10);y-=14
-        y-=2
-    y-=12;heading(d['sections'][3])
-    for k,v in d['edu']:
-        txt=k+' | ';draw(M,y,txt,10,'Helvetica-Bold');draw(M+stringWidth(txt,'Helvetica-Bold',10),y,v,10);y-=16
-    y-=3;link(M,y,d['focus'],PORT+'#engineering',9.3,color=TEAL)
-    assert y>=26
+'PT': dict(title='Desenvolvedor de Software Júnior | Full Stack, Backend e Automação',location='São Carlos, SP, Brasil | Remoto; presencial em São Carlos e Campinas',phone='(16) 99169-0935',summary='Desenvolvedor de software júnior com experiência prática em aplicações web, SaaS, APIs REST e automação. Desenvolvo interfaces e serviços de backend, com autenticação, controle de acesso, pagamentos e bancos de dados. Atuo com testes, depuração, publicação e manutenção de aplicações. Utilizo IA como apoio à implementação, revisão de código e testes.',heads=['Resumo profissional','Competências técnicas','Experiência em projetos independentes','Formação acadêmica','Idiomas'],skills=[('Linguagens','TypeScript, JavaScript, Python'),('Backend e dados','Node.js, REST APIs, SQL, PostgreSQL, Supabase, SQLite, Cloudflare Workers'),('Frontend','React, Next.js, HTML, CSS, Tailwind CSS'),('Qualidade e entrega','Testes unitários, de integração e funcionais, Playwright, unittest, debugging, logs, Git, GitHub Actions, CI/CD, Docker Compose, Vercel'),('Outras ferramentas','Android, Gradle, Luau, automação de navegador, Excel, documentação técnica')],projects=[('Meu Ritmo e Meu Ritmo App','SaaS e Android · 2026 · <link href="https://meuritmo.net" color="#1B6570">meuritmo.net</link>',['Desenvolvi e publiquei uma plataforma de organização e finanças; implementei autenticação, permissões, Pix via Asaas e persistência de dados com React, TypeScript, Next.js, Supabase e Cloudflare.','Criei módulos de agenda, lembretes, receitas, despesas, orçamentos, espaços compartilhados, exportação de dados e administração.','Publiquei versões do APK Android com notas offline e alarmes nativos; investiguei falhas de interface e notificações, corrigi bugs e mantive atualizações.','CI documentada: <b>392 testes Node.js e 12 testes Playwright aprovados.</b>']),('Imovance e API Studio','Python, APIs e QA · 2026',['Implementei protótipos de gestão imobiliária e requisições REST com validação JSON: <b>15 e 12 testes aprovados</b>, respectivamente, e <b>91% de cobertura</b> no escopo medido do Imovance.']),('Traincore, Doc Intelligence e FlowEngine','Web e automação · 2026',['Traincore (beta): planejamento de treinos, biblioteca de exercícios, cronômetro e integração com IA.','Doc Intelligence e FlowEngine: extração de dados de PDF/XLSX e execução de fluxos JSON condicionais.']),('Pulse Monitor, Freight Connect e LinkPilot','Protótipos · 2026',['Pulse Monitor e Freight Connect: monitoramento HTTP, incidentes, busca de cargas e estimativas de custos.','LinkPilot: protótipo Windows para busca de ofertas de afiliados, agendamento e logs de erros; automação de publicação ainda não validada de ponta a ponta.','Criei bots, automações de navegador e planilhas para uma empresa privada e experimentos em Roblox Studio com Luau.'])],edu=['<b>PUC-Campinas</b> | Bacharelado em Engenharia de Software | Aprovado; ingresso previsto em 2027','Ensino médio | 3º ano; conclusão prevista em 2026'],lang='Português: nativo | Inglês: intermediário (leitura e escrita mais desenvolvidas que conversação)',evidence='Evidências técnicas e resultados de CI'),
+'EN': dict(title='Junior Software Developer | Full Stack, Backend & Automation',location='São Carlos, SP, Brazil | Remote; on-site in São Carlos and Campinas',phone='+55 16 99169-0935',summary='Junior software developer with hands-on experience building web applications, SaaS products, REST APIs and automation tools. I develop user interfaces and backend services, including authentication, access control, payment integrations and database-backed features. I work on testing, debugging, deployment and maintenance, using AI-assisted tools for implementation, code review and testing.',heads=['Professional Summary','Technical Skills','Independent Project Experience','Education','Languages'],skills=[('Languages','TypeScript, JavaScript, Python'),('Backend & data','Node.js, REST APIs, SQL, PostgreSQL, Supabase, SQLite, Cloudflare Workers'),('Frontend','React, Next.js, HTML, CSS, Tailwind CSS'),('Quality & delivery','Unit, integration and functional testing, Playwright, unittest, debugging, logs, Git, GitHub Actions, CI/CD, Docker Compose, Vercel'),('Other tools','Android, Gradle, Luau, browser automation, Excel, technical documentation')],projects=[('Meu Ritmo & Meu Ritmo App','SaaS and Android · 2026 · <link href="https://meuritmo.net" color="#1B6570">meuritmo.net</link>',['Built and released a personal planning and finance platform; implemented authentication, access control, Asaas Pix payments and data persistence using React, TypeScript, Next.js, Supabase and Cloudflare.','Built scheduling, reminders, income and expense tracking, budgets, shared workspaces, data export and administration features.','Released Android APK versions with offline notes and native alarms; investigated UI and notification issues, fixed bugs and maintained updates.','Documented CI results: <b>392 Node.js tests and 12 Playwright tests passed.</b>']),('Imovance & API Studio','Python, APIs and QA · 2026',['Built property management and REST request prototypes with JSON validation: <b>15 and 12 tests passed</b>, respectively, with <b>91% coverage</b> in the measured Imovance scope.']),('Traincore, Doc Intelligence & FlowEngine','Web and automation · 2026',['Traincore (beta): workout planning, exercise library, rest timer and AI integration.','Doc Intelligence and FlowEngine: PDF/XLSX data extraction and conditional JSON workflow execution.']),('Pulse Monitor, Freight Connect & LinkPilot','Prototypes · 2026',['Pulse Monitor and Freight Connect: HTTP monitoring, incident tracking, freight search and cost estimation.','LinkPilot: Windows prototype for affiliate offer discovery, scheduling and error logging; publishing automation has not been validated end to end.','Created bots, browser and spreadsheet automations for a private business, and Roblox Studio experiments using Luau.'])],edu=['<b>PUC-Campinas</b> | Bachelor’s in Software Engineering | Admitted; expected entry in 2027','High school | Final year; expected completion in 2026'],lang='Portuguese: native | English: intermediate (reading and writing stronger than speaking)',evidence='Technical evidence and CI results')}
+W,H=A4
+ink='#222F39'; teal='#174A55'; muted='#40515A'; rule='#C9D9DC'; gold='#B9995E'
+def build(lang, d, size=10.5, leading=14, secgap=10, pgap=7):
+    out=Path(__file__).resolve().parent.parent/('Joao_Victor_Curriculo_PT.pdf' if lang=='PT' else 'Joao_Victor_Resume_EN.pdf')
+    c=canvas.Canvas(str(out),pagesize=A4,invariant=1); c.setTitle('João Victor da Silva | '+('Currículo' if lang=='PT' else 'Resume')); c.setAuthor('João Victor da Silva')
+    m=34; width=W-2*m; y=H-30
+    def par(s, font='Lato', fs=size, ld=leading, color=ink, indent=0, gap=0):
+        nonlocal y
+        p=Paragraph(s,ParagraphStyle('x',fontName=font,fontSize=fs,leading=ld,textColor=HexColor(color),splitLongWords=0,spaceAfter=0))
+        _,h=p.wrap(width-indent,1000);p.drawOn(c,m+indent,y-h);y-=h+gap
+    def section(s):
+        nonlocal y
+        y-=secgap
+        par(escape(s),'LatoHeavy',12.2,15,teal)
+        y-=2; c.setStrokeColor(HexColor(rule));c.setLineWidth(.7);c.line(m,y,W-m,y);y-=5
+    c.setFillColor(HexColor(teal));c.rect(m,y-3,width,3,fill=1,stroke=0);c.setFillColor(HexColor(gold));c.rect(m,y-3,45,3,fill=1,stroke=0);y-=11
+    par('João Victor da Silva','LatoHeavy',25,29,teal,gap=2)
+    par(escape(d['title']),'LatoBold',11.6,14.5,teal,gap=5)
+    par(escape(d['location']),'Lato',10.2,13,muted)
+    par('<link href="mailto:silva.joao.232334@gmail.com" color="#1B6570">silva.joao.232334@gmail.com</link>  |  '+escape(d['phone'])+'  |  <link href="https://github.com/JustJao1" color="#1B6570">github.com/JustJao1</link>  |  <link href="https://justjao1.vercel.app" color="#1B6570">justjao1.vercel.app</link>',fs=10.2,ld=13,color=muted)
+    section(d['heads'][0]);par(escape(d['summary']))
+    section(d['heads'][1])
+    for k,v in d['skills']: par('<b>'+escape(k)+':</b> '+escape(v),gap=1.0)
+    section(d['heads'][2])
+    for i,(name,meta,bullets) in enumerate(d['projects']):
+        if i:y-=pgap
+        par('<b>'+escape(name)+'</b> <font color="#40515A" size="9.6"> | '+meta+'</font>',fs=11.1,ld=14,color=teal,gap=2)
+        for b in bullets:
+            c.setFillColor(HexColor(teal));c.circle(m+2,y-7,1.15,fill=1,stroke=0);par(b,indent=9,gap=2.1)
+    section(d['heads'][3])
+    for e in d['edu']:par(e,gap=1)
+    section(d['heads'][4]);par(escape(d['lang']),gap=2)
+    par(escape(d['evidence'])+': <link href="https://justjao1.vercel.app/#engineering" color="#1B6570">justjao1.vercel.app/#engineering</link>',fs=9.8,ld=12.5,color=muted)
+    print(lang,'bottom',y,'font',size,'leading',leading)
+    assert y>=18, f'{lang} content overflows the page: {y}'
     c.showPage();c.save()
+for lang,d in D.items():build(lang,d)
