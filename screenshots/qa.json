@@ -3,10 +3,10 @@
     "id": "ritmo",
     "mobile": {
       "viewport": 390,
-      "document": 434,
-      "overflow": 44
+      "document": 390,
+      "overflow": 0
     },
-    "status": "review"
+    "status": "pass"
   },
   {
     "id": "mobile",
@@ -102,5 +102,10 @@
       }
     ],
     "scope": "anonymous demo, shared interface; not a real authenticated account"
+  },
+  {
+    "id": "api-guide-navigation",
+    "status": "pass",
+    "lessons": 4
   }
 ]
