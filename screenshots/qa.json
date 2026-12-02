@@ -1,0 +1,111 @@
+[
+  {
+    "id": "ritmo",
+    "mobile": {
+      "viewport": 390,
+      "document": 390,
+      "overflow": 0
+    },
+    "status": "pass"
+  },
+  {
+    "id": "mobile",
+    "mobile": {
+      "viewport": 390,
+      "document": 390,
+      "overflow": 0
+    },
+    "status": "pass"
+  },
+  {
+    "id": "forma",
+    "mobile": {
+      "viewport": 390,
+      "document": 390,
+      "overflow": 0
+    },
+    "status": "pass"
+  },
+  {
+    "id": "imovance",
+    "mobile": {
+      "viewport": 390,
+      "document": 390,
+      "overflow": 0
+    },
+    "status": "pass"
+  },
+  {
+    "id": "doc",
+    "mobile": {
+      "viewport": 390,
+      "document": 390,
+      "overflow": 0
+    },
+    "status": "pass"
+  },
+  {
+    "id": "flow",
+    "mobile": {
+      "viewport": 390,
+      "document": 390,
+      "overflow": 0
+    },
+    "status": "pass"
+  },
+  {
+    "id": "pulse",
+    "mobile": {
+      "viewport": 390,
+      "document": 390,
+      "overflow": 0
+    },
+    "status": "pass"
+  },
+  {
+    "id": "freight",
+    "mobile": {
+      "viewport": 390,
+      "document": 390,
+      "overflow": 0
+    },
+    "status": "pass"
+  },
+  {
+    "id": "api",
+    "mobile": {
+      "viewport": 390,
+      "document": 390,
+      "overflow": 0
+    },
+    "status": "pass"
+  },
+  {
+    "id": "ritmo-workspace",
+    "status": "pass",
+    "views": [
+      {
+        "area": "Agenda",
+        "heading": "Espaço para o que vem."
+      },
+      {
+        "area": "Gastos",
+        "heading": "Suas contas, às claras."
+      },
+      {
+        "area": "Notas",
+        "heading": "Ideias que ficam."
+      },
+      {
+        "area": "Rotina",
+        "heading": "Do seu jeito, todo dia."
+      }
+    ],
+    "scope": "anonymous demo, shared interface; not a real authenticated account"
+  },
+  {
+    "id": "api-guide-navigation",
+    "status": "pass",
+    "lessons": 4
+  }
+]
