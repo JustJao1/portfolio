@@ -77,6 +77,18 @@ with sync_playwright() as p:
                 document: document.documentElement.scrollWidth,
                 overflow: Math.max(0, document.documentElement.scrollWidth - document.documentElement.clientWidth)
             })""")
+            # Report geometry, not page content or account information.
+            if dims["overflow"] > 2:
+                dims["offenders"] = page.evaluate("""() => {
+                    const width = document.documentElement.clientWidth;
+                    return Array.from(document.querySelectorAll('body *')).map(el => {
+                        const r = el.getBoundingClientRect();
+                        return {tag: el.tagName.toLowerCase(),
+                                class: typeof el.className === 'string' ? el.className.slice(0,120) : '',
+                                right: Math.round(r.right), left: Math.round(r.left),
+                                excess: Math.round(Math.max(r.right-width,-r.left,0))};
+                    }).filter(x => x.excess > 2).sort((a,b) => b.excess-a.excess).slice(0,12);
+                }""")
             qa.append({"id": name, "mobile": dims, "status": "review" if dims["overflow"] > 2 else "pass"})
             page.screenshot(path=str(output / (name + "-mobile.jpg")), type="jpeg",
                             quality=75, animations="disabled", timeout=15000)
@@ -105,6 +117,32 @@ with sync_playwright() as p:
                    "scope": "anonymous demo, shared interface; not a real authenticated account"})
     except Exception as error:
         qa.append({"id": "ritmo-workspace", "status": "review", "reason": str(error)[:160]})
+    finally:
+        context.close()
+    # Exercise the public tutorial only; no personal accounts or external API requests.
+    context = browser.new_context(viewport={"width": 1440, "height": 900},
+                                  locale="pt-BR", reduced_motion="reduce",
+                                  extra_http_headers={"DNT": "1"})
+    page = context.new_page()
+    try:
+        page.goto(targets["api"][0], wait_until="domcontentloaded", timeout=45000)
+        lessons = page.locator("[data-lesson-index]")
+        if lessons.count() != 4:
+            raise RuntimeError("Expected four direct lesson controls")
+        for index in range(4):
+            lessons.nth(index).click(timeout=5000)
+            if lessons.nth(index).get_attribute("aria-current") != "step":
+                raise RuntimeError("Lesson selection did not update")
+        toggle = page.locator("#apiGuideToggle")
+        toggle.click(timeout=5000)
+        if page.locator("#apiLessonBody").is_visible():
+            raise RuntimeError("Guide did not collapse")
+        toggle.click(timeout=5000)
+        if not page.locator("#apiLessonBody").is_visible():
+            raise RuntimeError("Guide did not expand")
+        qa.append({"id": "api-guide-navigation", "status": "pass", "lessons": 4})
+    except Exception as error:
+        qa.append({"id": "api-guide-navigation", "status": "review", "reason": str(error)[:160]})
     finally:
         context.close()
     (output / "qa.json").write_text(json.dumps(qa, indent=2, ensure_ascii=False), encoding="utf-8")
