@@ -6,8 +6,9 @@ test.beforeEach(async({page})=>{
 });
 test('engineering evidence is bilingual and linked',async({page})=>{
   const section=page.locator('#engineering');
-  await expect(section.locator('.eng-card')).toHaveCount(10);
-  await expect(section.locator('.eng-card a[href$="/docs/engineering-quality.md"]')).toHaveCount(10);
+  await expect(page.locator('a[href*="/linkpilot"]')).toHaveCount(0);
+  await expect(section.locator('.eng-card')).toHaveCount(9);
+  await expect(section.locator('.eng-card a[href$="/docs/engineering-quality.md"]')).toHaveCount(9);
   await expect(section.locator('h2')).toHaveText(/Qualidade de software/);
   await expect(section.locator('h2 span[lang="pt-BR"]')).toBeVisible();
   await page.locator('[data-language=en]').click();

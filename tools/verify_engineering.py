@@ -18,7 +18,7 @@ source=Path('index.html').read_text()
 p=Check();p.feed(source)
 assert p.ids.count('engineering')==1
 assert '#engineering' in p.links
-for slug in ['meu-ritmo','api-studio','imovance','doc-intelligence','flow-engine','pulse-monitor','freight-connect','traincore','meu-ritmo-app','linkpilot']:
+for slug in ['meu-ritmo','api-studio','imovance','doc-intelligence','flow-engine','pulse-monitor','freight-connect','traincore','meu-ritmo-app']:
     assert any('/JustJao1/'+slug+'/blob/' in a and a.endswith('/docs/engineering-quality.md') for a in p.links),slug
 assert 'pt-BR' in p.lang and 'en' in p.lang
 assert Path('evidencias/engineering-quality-2026-11-28.md').exists()
@@ -31,3 +31,5 @@ for block in re.findall(r'<article\b[^>]*>[\s\S]*?</article>', source):
     if re.search(r'<h3[^>]*>Meu Ritmo App</h3>', block) or 'id="project-mobile"' in block:
         assert 'href="https://meuritmo.net/app"' not in block, 'App showcase points to web sign-in'
         assert 'href="https://meuritmo.net/download"' in block, 'App installation link missing'
+
+assert 'linkpilot' not in source.lower(), 'Inactive project exposed in portfolio'
