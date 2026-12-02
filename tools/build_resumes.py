@@ -21,7 +21,7 @@ D={
     "title": "Desenvolvedor de Software Júnior | Full Stack",
     "location": "Brasil | Remoto ou presencial em Campinas, SP",
     "phone": "(16) 99169-0935",
-    "summary": "Desenvolvedor júnior e responsável por um SaaS próprio, com experiência prática em desenvolvimento web, APIs REST, bancos de dados e integrações. Atuo da implementação à publicação, com testes, depuração e manutenção. Uso IA como ferramenta de apoio ao desenvolvimento e à revisão de código.",
+    "summary": "Desenvolvedor de software júnior e criador do Meu Ritmo, um SaaS de organização pessoal e finanças. Tenho experiência prática em desenvolvimento web, APIs REST, bancos de dados e integrações. Uso IA como apoio à implementação, revisão de código, depuração e testes.",
     "heads": [
       "Resumo profissional",
       "Competências técnicas",
@@ -82,7 +82,7 @@ D={
     "title": "Junior Software Developer | Full Stack",
     "location": "Brazil | Remote or on-site in Campinas, SP",
     "phone": "+55 16 99169-0935",
-    "summary": "Junior software developer and maintainer of an independent SaaS product, with hands-on experience in web development, REST APIs, databases and integrations. I work across implementation, deployment, testing, debugging and maintenance. I use AI tools to support development and code review.",
+    "summary": "Junior software developer and creator of Meu Ritmo, an independent personal planning and finance SaaS. Hands-on experience in web development, REST APIs, databases and integrations. I use AI tools to support implementation, code review, debugging and testing.",
     "heads": [
       "Professional Summary",
       "Technical Skills",
@@ -173,7 +173,7 @@ def build(lang, d, size=10.6, leading=13.7, secgap=12, pgap=8):
     section(d['heads'][3])
     for e in d['edu']:par(e,gap=1)
     section(d['heads'][4]);par(escape(d['lang']),gap=2)
-    par(escape(d['evidence'])+': <link href="https://justjao1.vercel.app/#engineering" color="#1B6570">justjao1.vercel.app/#engineering</link>',fs=9.8,ld=12.5,color=muted)
+    par(escape(d['evidence'])+': <link href="https://justjao1.vercel.app/#engineering" color="#1B6570">justjao1.vercel.app/#engineering</link> · <link href="https://github.com/JustJao1/meu-ritmo/actions/runs/46111126504" color="#1B6570">CI</link>',fs=9.8,ld=12.5,color=muted)
     print(lang,'bottom',y,'font',size,'leading',leading)
     assert y>=30, f'{lang} content overflows the page: {y}'
     c.showPage();c.save()
