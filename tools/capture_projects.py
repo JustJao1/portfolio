@@ -54,6 +54,60 @@ with sync_playwright() as p:
             results.append({"id": name, "url": url, "status": "unavailable", "reason": str(error)[:160]})
         finally:
             context.close()
+    # Inspect actual anonymous mobile layouts; never authenticate with a personal account.
+    qa = []
+    for name, (url, markers) in targets.items():
+        context = browser.new_context(viewport={"width": 390, "height": 844},
+                                      device_scale_factor=1, is_mobile=True, has_touch=True,
+                                      locale="pt-BR", reduced_motion="reduce",
+                                      extra_http_headers={"DNT": "1"})
+        page = context.new_page()
+        try:
+            response = page.goto(url, wait_until="domcontentloaded", timeout=45000)
+            if not response or response.status >= 400:
+                raise RuntimeError("HTTP error")
+            page.wait_for_timeout(1000)
+            for label in ("Não permitir estatísticas", "Não permitir"):
+                decline = page.get_by_role("button", name=label, exact=True)
+                if decline.count() and decline.first.is_visible():
+                    decline.first.click(timeout=3000)
+                    break
+            dims = page.evaluate("""() => ({
+                viewport: document.documentElement.clientWidth,
+                document: document.documentElement.scrollWidth,
+                overflow: Math.max(0, document.documentElement.scrollWidth - document.documentElement.clientWidth)
+            })""")
+            qa.append({"id": name, "mobile": dims, "status": "review" if dims["overflow"] > 2 else "pass"})
+            page.screenshot(path=str(output / (name + "-mobile.jpg")), type="jpeg",
+                            quality=75, animations="disabled", timeout=15000)
+        except Exception as error:
+            qa.append({"id": name, "status": "unavailable", "reason": str(error)[:160]})
+        finally:
+            context.close()
+    context = browser.new_context(viewport={"width": 1440, "height": 900},
+                                  device_scale_factor=1, locale="pt-BR",
+                                  reduced_motion="reduce", extra_http_headers={"DNT": "1"})
+    page = context.new_page()
+    try:
+        page.goto("https://meuritmo.net/", wait_until="domcontentloaded", timeout=45000)
+        page.get_by_role("button", name="Explorar demonstração", exact=True).click(timeout=10000)
+        page.locator(".mr-workspace-editorial .mr-page-scene").wait_for(timeout=15000)
+        page.locator(".mr-today-summary").wait_for(timeout=10000)
+        page.evaluate("document.fonts.ready")
+        page.screenshot(path=str(output / "ritmo-workspace.jpg"), type="jpeg",
+                        quality=82, animations="disabled", timeout=15000)
+        views = []
+        for area in ("Agenda", "Gastos", "Notas", "Rotina"):
+            page.locator(".sidebar nav").get_by_role("button", name=area, exact=True).click(timeout=5000)
+            page.locator(".mr-page-scene").wait_for(timeout=5000)
+            views.append({"area": area, "heading": page.locator(".mr-page-scene h1").inner_text()})
+        qa.append({"id": "ritmo-workspace", "status": "pass", "views": views,
+                   "scope": "anonymous demo, shared interface; not a real authenticated account"})
+    except Exception as error:
+        qa.append({"id": "ritmo-workspace", "status": "review", "reason": str(error)[:160]})
+    finally:
+        context.close()
+    (output / "qa.json").write_text(json.dumps(qa, indent=2, ensure_ascii=False), encoding="utf-8")
     browser.close()
 (output / "manifest.json").write_text(json.dumps(results, indent=2, ensure_ascii=False), encoding="utf-8")
 print(json.dumps(results, ensure_ascii=False))
