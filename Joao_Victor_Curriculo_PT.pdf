@@ -6,7 +6,7 @@ endobj
 << /Type /Pages /Kids [3 0 R] /Count 1 >>
 endobj
 3 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R /Annots [7 0 R 8 0 R 9 0 R 10 0 R 11 0 R] >>
 endobj
 4 0 obj
 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
@@ -15,84 +15,92 @@ endobj
 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
 endobj
 6 0 obj
-<< /Length 7358 >>
+<< /Length 5446 >>
 stream
-0.09 0.27 0.30 rg 27 818 541 3 re f 0.70 0.58 0.34 rg 27 818 47 3 re f
-0.09 0.27 0.30 rg BT /F2 25 Tf 1 0 0 1 27 798.00 Tm (Jo\343o Victor da Silva) Tj ET
-0.09 0.27 0.30 rg BT /F2 12.3 Tf 1 0 0 1 27 776.00 Tm (Desenvolvedor de Software J\372nior | Full Stack, Backend e Automa\347\343o) Tj ET
-0.26 0.32 0.34 rg BT /F1 10 Tf 1 0 0 1 27 759.00 Tm (S\343o Carlos, SP, Brasil | Remoto; presencial em S\343o Carlos e Campinas) Tj ET
-0.09 0.27 0.30 rg BT /F1 9.7 Tf 1 0 0 1 27 746.00 Tm (silva.joao.232334@gmail.com | \(16\) 99169-0935 | github.com/JustJao1 | justjao1.vercel.app) Tj ET
-0.09 0.27 0.30 rg BT /F2 12.3 Tf 1 0 0 1 27 725.00 Tm (Resumo profissional) Tj ET
-0.82 0.86 0.86 RG 0.5 w 27 721.00 m 568 721.00 l S
-0.13 0.18 0.20 rg BT /F1 10.5 Tf 1 0 0 1 27 707.29 Tm (Desenvolvedor de software j\372nior com experi\352ncia pr\341tica em aplica\347\365es web, SaaS, APIs REST e automa\347\343o.) Tj ET
-0.13 0.18 0.20 rg BT /F1 10.5 Tf 1 0 0 1 27 694.59 Tm (Desenvolvo interfaces e servi\347os de backend, com autentica\347\343o, controle de acesso, pagamentos e bancos de) Tj ET
-0.13 0.18 0.20 rg BT /F1 10.5 Tf 1 0 0 1 27 681.88 Tm (dados. Atuo com testes, depura\347\343o, publica\347\343o e manuten\347\343o. Utilizo IA como apoio \340 implementa\347\343o, revis\343o) Tj ET
-0.13 0.18 0.20 rg BT /F1 10.5 Tf 1 0 0 1 27 669.18 Tm (de c\363digo e testes.) Tj ET
-0.09 0.27 0.30 rg BT /F2 12.3 Tf 1 0 0 1 27 643.47 Tm (Compet\352ncias t\351cnicas) Tj ET
-0.82 0.86 0.86 RG 0.5 w 27 639.47 m 568 639.47 l S
-0.13 0.18 0.20 rg BT /F1 10.5 Tf 1 0 0 1 27 625.77 Tm (Linguagens: TypeScript, JavaScript, Python) Tj ET
-0.13 0.18 0.20 rg BT /F1 10.5 Tf 1 0 0 1 27 613.06 Tm (Backend e dados: Node.js, REST APIs, SQL, PostgreSQL, Supabase, SQLite, Cloudflare Workers) Tj ET
-0.13 0.18 0.20 rg BT /F1 10.5 Tf 1 0 0 1 27 600.36 Tm (Frontend: React, Next.js, HTML, CSS, Tailwind CSS) Tj ET
-0.13 0.18 0.20 rg BT /F1 10.5 Tf 1 0 0 1 27 587.65 Tm (Qualidade e entrega: testes unit\341rios, de integra\347\343o e funcionais, Playwright, unittest, debugging, logs, Git,) Tj ET
-0.13 0.18 0.20 rg BT /F1 10.5 Tf 1 0 0 1 27 574.95 Tm (GitHub Actions, CI/CD, Docker Compose, Vercel) Tj ET
-0.13 0.18 0.20 rg BT /F1 10.5 Tf 1 0 0 1 27 562.24 Tm (Outras ferramentas: Android, Gradle, Luau, automa\347\343o de navegador, Excel, documenta\347\343o t\351cnica) Tj ET
-0.09 0.27 0.30 rg BT /F2 12.3 Tf 1 0 0 1 27 536.54 Tm (Experi\352ncia em projetos independentes) Tj ET
-0.82 0.86 0.86 RG 0.5 w 27 532.54 m 568 532.54 l S
-0.09 0.27 0.30 rg BT /F2 10.5 Tf 1 0 0 1 27 516.63 Tm (Meu Ritmo e Meu Ritmo App | SaaS e Android \267 2026 \267 meuritmo.net) Tj ET
-0.09 0.27 0.30 rg BT /F1 10.5 Tf 1 0 0 1 27 503.93 Tm (\225) Tj ET
-0.13 0.18 0.20 rg BT /F1 10.5 Tf 1 0 0 1 38 503.93 Tm (Desenvolvi e publiquei uma plataforma de organiza\347\343o e finan\347as; implementei autentica\347\343o, permiss\365es, Pix) Tj ET
-0.13 0.18 0.20 rg BT /F1 10.5 Tf 1 0 0 1 38 491.22 Tm (via Asaas e persist\352ncia com React, TypeScript, Next.js, Supabase e Cloudflare.) Tj ET
-0.09 0.27 0.30 rg BT /F1 10.5 Tf 1 0 0 1 27 478.52 Tm (\225) Tj ET
-0.13 0.18 0.20 rg BT /F1 10.5 Tf 1 0 0 1 38 478.52 Tm (Criei m\363dulos de agenda, lembretes, receitas, despesas, or\347amentos, espa\347os compartilhados, exporta\347\343o de) Tj ET
-0.13 0.18 0.20 rg BT /F1 10.5 Tf 1 0 0 1 38 465.81 Tm (dados e administra\347\343o.) Tj ET
-0.09 0.27 0.30 rg BT /F1 10.5 Tf 1 0 0 1 27 453.11 Tm (\225) Tj ET
-0.13 0.18 0.20 rg BT /F1 10.5 Tf 1 0 0 1 38 453.11 Tm (Publiquei APKs Android com notas offline e alarmes nativos; investiguei falhas de interface e notifica\347\365es,) Tj ET
-0.13 0.18 0.20 rg BT /F1 10.5 Tf 1 0 0 1 38 440.40 Tm (corrigi bugs e mantive atualiza\347\365es.) Tj ET
-0.09 0.27 0.30 rg BT /F1 10.5 Tf 1 0 0 1 27 427.70 Tm (\225) Tj ET
-0.13 0.18 0.20 rg BT /F1 10.5 Tf 1 0 0 1 38 427.70 Tm (CI documentada: 392 testes Node.js e 12 testes Playwright aprovados.) Tj ET
-0.09 0.27 0.30 rg BT /F2 10.5 Tf 1 0 0 1 27 410.79 Tm (SearchJobs | Plataforma web beta \267 2026 \267 searchjobs-global.vercel.app) Tj ET
-0.09 0.27 0.30 rg BT /F1 10.5 Tf 1 0 0 1 27 398.09 Tm (\225) Tj ET
-0.13 0.18 0.20 rg BT /F1 10.5 Tf 1 0 0 1 38 398.09 Tm (Desenvolvi um radar global de vagas e cursos com integra\347\343o de fontes externas, indexa\347\343o e revalida\347\343o de) Tj ET
-0.13 0.18 0.20 rg BT /F1 10.5 Tf 1 0 0 1 38 385.38 Tm (an\372ncios, filtros e busca multil\355ngue.) Tj ET
-0.09 0.27 0.30 rg BT /F1 10.5 Tf 1 0 0 1 27 372.68 Tm (\225) Tj ET
-0.13 0.18 0.20 rg BT /F1 10.5 Tf 1 0 0 1 38 372.68 Tm (Implementei rotas de API em Python e JavaScript, automa\347\343o de coleta e recursos de IA aplicada \340) Tj ET
-0.13 0.18 0.20 rg BT /F1 10.5 Tf 1 0 0 1 38 359.97 Tm (descoberta; publica\347\343o na Vercel.) Tj ET
-0.09 0.27 0.30 rg BT /F2 10.5 Tf 1 0 0 1 27 343.07 Tm (Imovance e API Studio | Python, APIs e QA \267 2026) Tj ET
-0.09 0.27 0.30 rg BT /F1 10.5 Tf 1 0 0 1 27 330.36 Tm (\225) Tj ET
-0.13 0.18 0.20 rg BT /F1 10.5 Tf 1 0 0 1 38 330.36 Tm (Implementei prot\363tipos de gest\343o imobili\341ria e requisi\347\365es REST com valida\347\343o JSON: 15 e 12 testes) Tj ET
-0.13 0.18 0.20 rg BT /F1 10.5 Tf 1 0 0 1 38 317.66 Tm (aprovados, respectivamente, e 91% de cobertura no escopo medido do Imovance.) Tj ET
-0.09 0.27 0.30 rg BT /F2 10.5 Tf 1 0 0 1 27 300.75 Tm (Traincore, Doc Intelligence e FlowEngine | Web e automa\347\343o \267 2026) Tj ET
-0.09 0.27 0.30 rg BT /F1 10.5 Tf 1 0 0 1 27 288.05 Tm (\225) Tj ET
-0.13 0.18 0.20 rg BT /F1 10.5 Tf 1 0 0 1 38 288.05 Tm (Traincore \(beta\): planejamento de treinos, biblioteca de exerc\355cios, cron\364metro e integra\347\343o com IA.) Tj ET
-0.09 0.27 0.30 rg BT /F1 10.5 Tf 1 0 0 1 27 275.34 Tm (\225) Tj ET
-0.13 0.18 0.20 rg BT /F1 10.5 Tf 1 0 0 1 38 275.34 Tm (Doc Intelligence e FlowEngine: extra\347\343o de dados de PDF/XLSX e execu\347\343o de fluxos JSON condicionais.) Tj ET
-0.09 0.27 0.30 rg BT /F2 10.5 Tf 1 0 0 1 27 258.44 Tm (Pulse Monitor e Freight Connect | Prot\363tipos \267 2026) Tj ET
-0.09 0.27 0.30 rg BT /F1 10.5 Tf 1 0 0 1 27 245.73 Tm (\225) Tj ET
-0.13 0.18 0.20 rg BT /F1 10.5 Tf 1 0 0 1 38 245.73 Tm (Monitoramento HTTP, incidentes, busca de cargas e estimativas de custos.) Tj ET
-0.09 0.27 0.30 rg BT /F1 10.5 Tf 1 0 0 1 27 233.03 Tm (\225) Tj ET
-0.13 0.18 0.20 rg BT /F1 10.5 Tf 1 0 0 1 38 233.03 Tm (Criei bots, automa\347\365es de navegador e planilhas para uma empresa privada e experimentos em Roblox Studio) Tj ET
-0.13 0.18 0.20 rg BT /F1 10.5 Tf 1 0 0 1 38 220.32 Tm (com Luau.) Tj ET
-0.09 0.27 0.30 rg BT /F2 12.3 Tf 1 0 0 1 27 192.62 Tm (Forma\347\343o acad\352mica) Tj ET
-0.82 0.86 0.86 RG 0.5 w 27 188.62 m 568 188.62 l S
-0.13 0.18 0.20 rg BT /F1 10.5 Tf 1 0 0 1 27 174.91 Tm (PUC-Campinas | Bacharelado em Engenharia de Software | Aprovado; ingresso previsto em 2027) Tj ET
-0.13 0.18 0.20 rg BT /F1 10.5 Tf 1 0 0 1 27 162.21 Tm (Ensino m\351dio | 3\272 ano; conclus\343o prevista em 2026) Tj ET
-0.09 0.27 0.30 rg BT /F2 12.3 Tf 1 0 0 1 27 136.50 Tm (Idiomas) Tj ET
-0.82 0.86 0.86 RG 0.5 w 27 132.50 m 568 132.50 l S
-0.13 0.18 0.20 rg BT /F1 10.5 Tf 1 0 0 1 27 118.80 Tm (Portugu\352s: nativo | Ingl\352s: intermedi\341rio \(leitura e escrita mais desenvolvidas que conversa\347\343o\)) Tj ET
-0.13 0.18 0.20 rg BT /F1 10.5 Tf 1 0 0 1 27 106.09 Tm (Evid\352ncias t\351cnicas e resultados de CI: justjao1.vercel.app/#engineering) Tj ET
+0.09 0.27 0.30 rg 35 815 525 3 re f 0.70 0.58 0.34 rg 35 815 44 3 re f
+0.09 0.27 0.30 rg BT /F2 26 Tf 1 0 0 1 35 790.00 Tm (Jo\343o Victor da Silva) Tj ET
+0.09 0.27 0.30 rg BT /F2 12.6 Tf 1 0 0 1 35 768.00 Tm (Desenvolvedor de Software J\372nior | Full Stack, Backend e Automa\347\343o) Tj ET
+0.26 0.32 0.34 rg BT /F1 10.6 Tf 1 0 0 1 35 749.00 Tm (S\343o Carlos, SP, Brasil | Remoto; presencial em S\343o Carlos e Campinas) Tj ET
+0.26 0.32 0.34 rg BT /F1 10.6 Tf 1 0 0 1 35 734.00 Tm (silva.joao.232334@gmail.com | \(16\) 99169-0935) Tj ET
+0.09 0.27 0.30 rg BT /F1 10.6 Tf 1 0 0 1 35 719.00 Tm (github.com/JustJao1) Tj ET
+0.09 0.27 0.30 rg BT /F1 10.6 Tf 1 0 0 1 165 719.00 Tm (justjao1.vercel.app) Tj ET
+0.09 0.27 0.30 rg BT /F2 13 Tf 1 0 0 1 35 696.00 Tm (Resumo profissional) Tj ET
+0.82 0.86 0.86 RG 0.5 w 35 692.00 m 560 692.00 l S
+0.13 0.18 0.20 rg BT /F1 11.2 Tf 1 0 0 1 35 676.44 Tm (Desenvolvedor de software j\372nior com experi\352ncia pr\341tica em aplica\347\365es web, SaaS, APIs REST e) Tj ET
+0.13 0.18 0.20 rg BT /F1 11.2 Tf 1 0 0 1 35 661.88 Tm (automa\347\343o. Desenvolvo interfaces e servi\347os de backend, integro autentica\347\343o, bancos de dados e) Tj ET
+0.13 0.18 0.20 rg BT /F1 11.2 Tf 1 0 0 1 35 647.32 Tm (pagamentos e atuo com testes, depura\347\343o e publica\347\343o. Utilizo IA como apoio \340 implementa\347\343o e) Tj ET
+0.13 0.18 0.20 rg BT /F1 11.2 Tf 1 0 0 1 35 632.76 Tm (revis\343o de c\363digo.) Tj ET
+0.09 0.27 0.30 rg BT /F2 13 Tf 1 0 0 1 35 603.20 Tm (Compet\352ncias t\351cnicas) Tj ET
+0.82 0.86 0.86 RG 0.5 w 35 599.20 m 560 599.20 l S
+0.13 0.18 0.20 rg BT /F1 11.2 Tf 1 0 0 1 35 583.64 Tm (Linguagens: TypeScript, JavaScript, Python, SQL) Tj ET
+0.13 0.18 0.20 rg BT /F1 11.2 Tf 1 0 0 1 35 569.08 Tm (Frontend: React, Next.js, HTML, CSS, Tailwind CSS) Tj ET
+0.13 0.18 0.20 rg BT /F1 11.2 Tf 1 0 0 1 35 554.52 Tm (Backend e dados: Node.js, APIs REST, PostgreSQL, Supabase, SQLite, Cloudflare Workers) Tj ET
+0.13 0.18 0.20 rg BT /F1 11.2 Tf 1 0 0 1 35 539.96 Tm (Qualidade e entrega: Playwright, unittest, testes unit\341rios e de integra\347\343o, Git, GitHub Actions, CI/CD,) Tj ET
+0.13 0.18 0.20 rg BT /F1 11.2 Tf 1 0 0 1 35 525.40 Tm (Docker Compose, Vercel) Tj ET
+0.13 0.18 0.20 rg BT /F1 11.2 Tf 1 0 0 1 35 510.84 Tm (Mobile: Android, Gradle) Tj ET
+0.09 0.27 0.30 rg BT /F2 13 Tf 1 0 0 1 35 481.28 Tm (Projetos principais) Tj ET
+0.82 0.86 0.86 RG 0.5 w 35 477.28 m 560 477.28 l S
+0.09 0.27 0.30 rg BT /F2 11.2 Tf 1 0 0 1 35 457.72 Tm (Meu Ritmo | SaaS \267 2026 \267 meuritmo.net) Tj ET
+0.09 0.27 0.30 rg BT /F1 11.2 Tf 1 0 0 1 35 443.16 Tm (\225) Tj ET
+0.13 0.18 0.20 rg BT /F1 11.2 Tf 1 0 0 1 47 443.16 Tm (Desenvolvi e publiquei uma plataforma de organiza\347\343o pessoal e finan\347as com React, TypeScript,) Tj ET
+0.13 0.18 0.20 rg BT /F1 11.2 Tf 1 0 0 1 47 428.60 Tm (Next.js, Supabase e Cloudflare.) Tj ET
+0.09 0.27 0.30 rg BT /F1 11.2 Tf 1 0 0 1 35 414.04 Tm (\225) Tj ET
+0.13 0.18 0.20 rg BT /F1 11.2 Tf 1 0 0 1 47 414.04 Tm (Implementei autentica\347\343o, controle de acesso, pagamentos Pix via Asaas, agenda, rotinas e gest\343o) Tj ET
+0.13 0.18 0.20 rg BT /F1 11.2 Tf 1 0 0 1 47 399.48 Tm (financeira.) Tj ET
+0.09 0.27 0.30 rg BT /F1 11.2 Tf 1 0 0 1 35 384.92 Tm (\225) Tj ET
+0.13 0.18 0.20 rg BT /F1 11.2 Tf 1 0 0 1 47 384.92 Tm (CI documentada: 392 testes Node.js e 12 testes Playwright aprovados.) Tj ET
+0.09 0.27 0.30 rg BT /F2 11.2 Tf 1 0 0 1 35 363.36 Tm (Meu Ritmo App | Android \267 2026) Tj ET
+0.09 0.27 0.30 rg BT /F1 11.2 Tf 1 0 0 1 35 348.80 Tm (\225) Tj ET
+0.13 0.18 0.20 rg BT /F1 11.2 Tf 1 0 0 1 47 348.80 Tm (Desenvolvi e publiquei o aplicativo complementar com alarmes nativos e notas offline; mantive) Tj ET
+0.13 0.18 0.20 rg BT /F1 11.2 Tf 1 0 0 1 47 334.24 Tm (vers\365es APK e corrigi falhas de interface e notifica\347\365es.) Tj ET
+0.09 0.27 0.30 rg BT /F2 11.2 Tf 1 0 0 1 35 312.68 Tm (SearchJobs | Plataforma web beta \267 2026) Tj ET
+0.09 0.27 0.30 rg BT /F1 11.2 Tf 1 0 0 1 35 298.12 Tm (\225) Tj ET
+0.13 0.18 0.20 rg BT /F1 11.2 Tf 1 0 0 1 47 298.12 Tm (Desenvolvi um radar global de vagas e cursos com integra\347\343o de fontes externas, indexa\347\343o de) Tj ET
+0.13 0.18 0.20 rg BT /F1 11.2 Tf 1 0 0 1 47 283.56 Tm (an\372ncios, filtros e interface multil\355ngue.) Tj ET
+0.09 0.27 0.30 rg BT /F1 11.2 Tf 1 0 0 1 35 269.00 Tm (\225) Tj ET
+0.13 0.18 0.20 rg BT /F1 11.2 Tf 1 0 0 1 47 269.00 Tm (Implementei APIs em Python e JavaScript, revalida\347\343o de an\372ncios, automa\347\343o de coleta e) Tj ET
+0.13 0.18 0.20 rg BT /F1 11.2 Tf 1 0 0 1 47 254.44 Tm (recursos de IA aplicada \340 descoberta.) Tj ET
+0.09 0.27 0.30 rg BT /F2 11.2 Tf 1 0 0 1 35 232.88 Tm (Outros projetos, demonstra\347\365es e evid\352ncias t\351cnicas: justjao1.vercel.app) Tj ET
+0.09 0.27 0.30 rg BT /F2 13 Tf 1 0 0 1 35 203.32 Tm (Forma\347\343o acad\352mica) Tj ET
+0.82 0.86 0.86 RG 0.5 w 35 199.32 m 560 199.32 l S
+0.13 0.18 0.20 rg BT /F1 11.2 Tf 1 0 0 1 35 183.76 Tm (PUC-Campinas | Engenharia de Software | Aprovado; ingresso previsto em 2027) Tj ET
+0.13 0.18 0.20 rg BT /F1 11.2 Tf 1 0 0 1 35 169.20 Tm (Ensino m\351dio | 3\272 ano; conclus\343o prevista em 2026) Tj ET
+0.09 0.27 0.30 rg BT /F2 13 Tf 1 0 0 1 35 139.64 Tm (Idiomas) Tj ET
+0.82 0.86 0.86 RG 0.5 w 35 135.64 m 560 135.64 l S
+0.13 0.18 0.20 rg BT /F1 11.2 Tf 1 0 0 1 35 120.08 Tm (Portugu\352s: nativo | Ingl\352s: intermedi\341rio \(leitura e escrita mais desenvolvidas que conversa\347\343o\)) Tj ET
 endstream
 endobj
+7 0 obj
+<< /Type /Annot /Subtype /Link /Rect [35 716 150 730] /Border [0 0 0] /A << /S /URI /URI (https://github.com/JustJao1) >> >>
+endobj
+8 0 obj
+<< /Type /Annot /Subtype /Link /Rect [165 716 274 730] /Border [0 0 0] /A << /S /URI /URI (https://justjao1.vercel.app/) >> >>
+endobj
+9 0 obj
+<< /Type /Annot /Subtype /Link /Rect [35 454.72000000000054 295 468.72000000000054] /Border [0 0 0] /A << /S /URI /URI (https://meuritmo.net/) >> >>
+endobj
+10 0 obj
+<< /Type /Annot /Subtype /Link /Rect [35 309.6800000000005 270 323.6800000000005] /Border [0 0 0] /A << /S /URI /URI (https://searchjobs-global.vercel.app/) >> >>
+endobj
+11 0 obj
+<< /Type /Annot /Subtype /Link /Rect [35 229.8800000000005 560 243.8800000000005] /Border [0 0 0] /A << /S /URI /URI (https://justjao1.vercel.app/) >> >>
+endobj
 xref
-0 7
+0 12
 0000000000 65535 f 
 0000000009 00000 n 
 0000000058 00000 n 
 0000000115 00000 n 
-0000000251 00000 n 
-0000000348 00000 n 
-0000000450 00000 n 
+0000000293 00000 n 
+0000000390 00000 n 
+0000000492 00000 n 
+0000005989 00000 n 
+0000006129 00000 n 
+0000006271 00000 n 
+0000006435 00000 n 
+0000006614 00000 n 
 trailer
-<< /Size 7 /Root 1 0 R >>
+<< /Size 12 /Root 1 0 R >>
 startxref
-7859
+6784
 %%EOF
