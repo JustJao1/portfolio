@@ -1,0 +1,54 @@
+name: Capture SearchJobs portfolio preview
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/capture-searchjobs.yml]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  capture:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm install --prefix tools/browser --ignore-scripts --no-audit --no-fund
+      - run: npx --prefix tools/browser playwright install --with-deps chromium
+      - name: Capture public SearchJobs home page
+        working-directory: tools/browser
+        run: |
+          node --input-type=module <<'JS'
+          import { chromium } from '@playwright/test';
+          import { mkdirSync } from 'node:fs';
+          const browser=await chromium.launch({headless:true});
+          try {
+            const page=await browser.newPage({viewport:{width:1440,height:900},deviceScaleFactor:1,locale:'pt-BR',reducedMotion:'reduce'});
+            const res=await page.goto('https://searchjobs-global.vercel.app/',{waitUntil:'domcontentloaded',timeout:45000});
+            if(!res?.ok() || new URL(page.url()).hostname!=='searchjobs-global.vercel.app') throw Error('Public page not available');
+            await page.waitForFunction(()=>/SearchJobs/i.test(document.body.innerText)&&/vaga|oportunidade/i.test(document.body.innerText),{timeout:30000});
+            await page.evaluate(()=>document.fonts.ready);
+            await page.waitForTimeout(2500);
+            await page.evaluate(()=>window.scrollTo(0,0));
+            mkdirSync('../../screenshots',{recursive:true});
+            await page.screenshot({path:'../../screenshots/searchjobs.jpg',type:'jpeg',quality:92,animations:'disabled',caret:'hide'});
+          } finally { await browser.close(); }
+          JS
+      - name: Save only the captured preview
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- screenshots/searchjobs.jpg
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m 'Add current SearchJobs interface capture'
+          auth=$(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)
+          echo "::add-mask::$auth"
+          export GIT_CONFIG_COUNT=1 GIT_CONFIG_KEY_0=http.https://github.com/.extraheader GIT_CONFIG_VALUE_0="AUTHORIZATION: basic $auth"
+          git pull --rebase origin main
+          git push origin HEAD:main
