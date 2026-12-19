@@ -1,180 +1,93 @@
-from reportlab.pdfgen import canvas
-from reportlab.lib.pagesizes import A4
-from reportlab.lib.colors import HexColor
-from reportlab.pdfbase import pdfmetrics
-from reportlab.pdfbase.ttfonts import TTFont
-from reportlab.lib.styles import ParagraphStyle
-from reportlab.platypus import Paragraph
+"""Regenerate the bilingual resumes using the currently published one-page layout."""
 from pathlib import Path
-from xml.sax.saxutils import escape
-import subprocess
+from reportlab.pdfgen import canvas
 
-font_dir = Path('/usr/share/fonts/truetype/lato')
-if not all((font_dir / f'Lato-{weight}.ttf').is_file() for weight in ('Regular','Bold','Heavy')):
-    subprocess.run(['sudo','apt-get','update'],check=True)
-    subprocess.run(['sudo','apt-get','install','-y','fonts-lato'],check=True)
-for n,f in [('Lato','Lato-Regular.ttf'),('LatoBold','Lato-Bold.ttf'),('LatoHeavy','Lato-Heavy.ttf')]:
-    pdfmetrics.registerFont(TTFont(n,str(font_dir/f)))
-pdfmetrics.registerFontFamily('Lato',normal='Lato',bold='LatoBold')
-D={
-  "PT": {
-    "title": "Desenvolvedor de Software Júnior | Full Stack",
-    "location": "Brasil | Remoto ou presencial em Campinas, SP",
-    "phone": "(16) 99169-0935",
-    "summary": "Desenvolvedor de software júnior e criador do Meu Ritmo, um SaaS de organização pessoal e finanças. Tenho experiência prática em desenvolvimento web, APIs REST, bancos de dados e integrações. Uso IA como apoio à implementação, revisão de código, depuração e testes.",
-    "heads": [
-      "Resumo profissional",
-      "Competências técnicas",
-      "Experiência em projetos independentes",
-      "Formação acadêmica",
-      "Idiomas"
-    ],
-    "skills": [
-      [
-        "Linguagens",
-        "TypeScript, JavaScript, Python, SQL"
-      ],
-      [
-        "Frontend",
-        "React, Next.js, HTML, CSS, Tailwind CSS"
-      ],
-      [
-        "Backend e dados",
-        "Node.js, APIs REST, webhooks, Supabase Auth/Storage, Cloudflare Workers, D1 (SQLite)"
-      ],
-      [
-        "Qualidade e infraestrutura",
-        "Git, GitHub Actions, CI/CD, Node Test Runner, Playwright, Docker Compose, Vercel"
-      ],
-      [
-        "Android",
-        "Gradle, distribuição de APK, armazenamento local"
-      ]
-    ],
-    "projects": [
-      [
-        "Meu Ritmo — produto SaaS",
-        "Desenvolvimento e manutenção · 2026 · <link href=\"https://meuritmo.net\" color=\"#1B6570\">meuritmo.net</link>",
-        [
-          "Desenvolvi uma aplicação web de organização pessoal e finanças com React, Next.js, TypeScript, Cloudflare Workers e D1.",
-          "Integrei autenticação Supabase, controle de acesso, sessões e armazenamento; implementei pagamentos Pix via Asaas com webhook autenticado e ativação após confirmação da cobrança.",
-          "Implementei agenda, rotinas, lembretes, orçamento, receitas e despesas, espaços compartilhados, cupons, exportação e administração.",
-          "Automatizei verificações de código, build e testes em CI. Registro de 28/11/2026: <b>392 testes Node e 12 testes Playwright aprovados</b> (desktop e mobile); 71,92% de cobertura de linhas no escopo instrumentado.",
-          "Realizei manutenção, depuração e correções; documentei arquitetura, decisões técnicas e limites de validação."
-        ]
-      ],
-      [
-        "Meu Ritmo App — Android",
-        "Aplicativo complementar · 2026 · <link href=\"https://meuritmo.net/download\" color=\"#1B6570\">meuritmo.net/download</link>",
-        [
-          "Publiquei e mantive versões do APK, com módulo de notas offline e alarmes nativos, acesso à plataforma web e fluxo de atualização."
-        ]
-      ]
-    ],
-    "edu": [
-      "<b>PUC-Campinas</b> | Engenharia de Software | Aprovado; ingresso previsto em 2027",
-      "Ensino médio | Conclusão prevista em 2026"
-    ],
-    "lang": "Português: nativo | Inglês: intermediário",
-    "evidence": "Código, arquitetura e evidências de CI"
-  },
-  "EN": {
-    "title": "Junior Software Developer | Full Stack",
-    "location": "Brazil | Remote or on-site in Campinas, SP",
-    "phone": "+55 16 99169-0935",
-    "summary": "Junior software developer and creator of Meu Ritmo, an independent personal planning and finance SaaS. Hands-on experience in web development, REST APIs, databases and integrations. I use AI tools to support implementation, code review, debugging and testing.",
-    "heads": [
-      "Professional Summary",
-      "Technical Skills",
-      "Independent Project Experience",
-      "Education",
-      "Languages"
-    ],
-    "skills": [
-      [
-        "Languages",
-        "TypeScript, JavaScript, Python, SQL"
-      ],
-      [
-        "Frontend",
-        "React, Next.js, HTML, CSS, Tailwind CSS"
-      ],
-      [
-        "Backend & data",
-        "Node.js, REST APIs, webhooks, Supabase Auth/Storage, Cloudflare Workers, D1 (SQLite)"
-      ],
-      [
-        "Quality & infrastructure",
-        "Git, GitHub Actions, CI/CD, Node Test Runner, Playwright, Docker Compose, Vercel"
-      ],
-      [
-        "Android",
-        "Gradle, APK distribution, local storage"
-      ]
-    ],
-    "projects": [
-      [
-        "Meu Ritmo — SaaS product",
-        "Development and maintenance · 2026 · <link href=\"https://meuritmo.net\" color=\"#1B6570\">meuritmo.net</link>",
-        [
-          "Built a personal planning and finance web application using React, Next.js, TypeScript, Cloudflare Workers and D1.",
-          "Integrated Supabase authentication, access control, sessions and storage; implemented Asaas Pix payments with authenticated webhooks and access activation after confirmed settlement.",
-          "Developed scheduling, routines, reminders, budgets, income and expense tracking, shared spaces, coupons, data export and administration.",
-          "Automated code checks, builds and CI tests. November 28, 2026 snapshot: <b>392 Node tests and 12 Playwright tests passed</b> (desktop and mobile); 71.92% line coverage in the instrumented scope.",
-          "Maintained the application, investigated defects and documented architecture, technical decisions and validation limits."
-        ]
-      ],
-      [
-        "Meu Ritmo App — Android",
-        "Companion application · 2026 · <link href=\"https://meuritmo.net/download\" color=\"#1B6570\">meuritmo.net/download</link>",
-        [
-          "Released and maintained APK builds with an offline notes and native alarms module, access to the web platform and an update flow."
-        ]
-      ]
-    ],
-    "edu": [
-      "<b>PUC-Campinas</b> | Software Engineering | Admitted; expected entry in 2027",
-      "High school | Expected completion in 2026"
-    ],
-    "lang": "Portuguese: native | English: intermediate",
-    "evidence": "Source code, architecture and CI evidence"
-  }
-}
+ROOT = Path(__file__).resolve().parent.parent
+TEAL = (0.09, 0.27, 0.30)
+INK = (0.13, 0.18, 0.20)
+MUTED = (0.26, 0.32, 0.34)
+GOLD = (0.70, 0.58, 0.34)
+RULE = (0.82, 0.86, 0.86)
 
-W,H=A4
-ink='#222F39'; teal='#174A55'; muted='#40515A'; rule='#C9D9DC'; gold='#B9995E'
-def build(lang, d, size=10.6, leading=13.7, secgap=12, pgap=8):
-    out=Path(__file__).resolve().parent.parent/('Joao_Victor_Curriculo_PT.pdf' if lang=='PT' else 'Joao_Victor_Resume_EN.pdf')
-    c=canvas.Canvas(str(out),pagesize=A4,invariant=1); c.setTitle('João Victor da Silva | '+('Currículo' if lang=='PT' else 'Resume')); c.setAuthor('João Victor da Silva')
-    m=42; width=W-2*m; y=H-36
-    def par(s, font='Lato', fs=size, ld=leading, color=ink, indent=0, gap=0):
-        nonlocal y
-        p=Paragraph(s,ParagraphStyle('x',fontName=font,fontSize=fs,leading=ld,textColor=HexColor(color),splitLongWords=0,spaceAfter=0))
-        _,h=p.wrap(width-indent,1000);p.drawOn(c,m+indent,y-h);y-=h+gap
-    def section(s):
-        nonlocal y
-        y-=secgap
-        par(escape(s),'LatoHeavy',12.0,14.5,teal)
-        y-=2; c.setStrokeColor(HexColor(rule));c.setLineWidth(.7);c.line(m,y,W-m,y);y-=5
-    c.setFillColor(HexColor(teal));c.rect(m,y-3,width,3,fill=1,stroke=0);c.setFillColor(HexColor(gold));c.rect(m,y-3,45,3,fill=1,stroke=0);y-=11
-    par('João Victor da Silva','LatoHeavy',28,34,teal,gap=5)
-    par(escape(d['title']),'LatoBold',12.5,17,teal,gap=9)
-    par(escape(d['location']),'Lato',10.2,13,muted)
-    par('<link href="mailto:silva.joao.232334@gmail.com" color="#1B6570">silva.joao.232334@gmail.com</link>  |  '+escape(d['phone'])+'  |  <link href="https://github.com/JustJao1" color="#1B6570">github.com/JustJao1</link>  |  <link href="https://justjao1.vercel.app" color="#1B6570">justjao1.vercel.app</link>',fs=10.2,ld=13,color=muted)
-    section(d['heads'][0]);par(escape(d['summary']))
-    section(d['heads'][1])
-    for k,v in d['skills']: par('<b>'+escape(k)+':</b> '+escape(v),gap=1.0)
-    section(d['heads'][2])
-    for i,(name,meta,bullets) in enumerate(d['projects']):
-        if i:y-=pgap
-        par('<b>'+escape(name)+'</b> <font color="#40515A" size="9.6"> | '+meta+'</font>',fs=11.1,ld=14.5,color=teal,gap=4)
-        for b in bullets:
-            c.setFillColor(HexColor(teal));c.circle(m+2,y-7,1.15,fill=1,stroke=0);par(b,indent=11,gap=3)
-    section(d['heads'][3])
-    for e in d['edu']:par(e,gap=1)
-    section(d['heads'][4]);par(escape(d['lang']),gap=2)
-    par(escape(d['evidence'])+': <link href="https://justjao1.vercel.app/#engineering" color="#1B6570">justjao1.vercel.app/#engineering</link> · <link href="https://github.com/JustJao1/meu-ritmo/actions/runs/46111126504" color="#1B6570">CI</link>',fs=9.8,ld=12.5,color=muted)
-    print(lang,'bottom',y,'font',size,'leading',leading)
-    assert y>=30, f'{lang} content overflows the page: {y}'
-    c.showPage();c.save()
-for lang,d in D.items():build(lang,d)
+# Common row positions and text for each language.
+# (color, font, size, x, y, Portuguese, English)
+ROWS = [
+    (TEAL, True, 26.0, 35.0, 790.0, 'João Victor da Silva', 'João Victor da Silva'),
+    (TEAL, True, 12.6, 35.0, 768.0, 'Desenvolvedor de Software Júnior | Full Stack, Backend e Automação', 'Junior Software Developer | Full Stack, Backend & Automation'),
+    (MUTED, False, 10.6, 35.0, 749.0, 'São Carlos, SP, Brasil | Remoto; presencial em São Carlos e Campinas', 'São Carlos, SP, Brazil | Remote; on-site in São Carlos and Campinas'),
+    (MUTED, False, 10.6, 35.0, 734.0, 'silva.joao.232334@gmail.com | (16) 99169-0935', 'silva.joao.232334@gmail.com | +55 16 99169-0935'),
+    (TEAL, False, 10.6, 35.0, 719.0, 'github.com/JustJao1', 'github.com/JustJao1'),
+    (TEAL, False, 10.6, 165.0, 719.0, 'justjao1.vercel.app', 'justjao1.vercel.app'),
+    (TEAL, True, 13.0, 35.0, 696.0, 'Resumo profissional', 'Professional Summary'),
+    (INK, False, 11.2, 35.0, 676.44, 'Desenvolvedor de software júnior com experiência prática em aplicações web, SaaS, APIs REST e', 'Junior software developer with hands-on experience building web applications, SaaS products,'),
+    (INK, False, 11.2, 35.0, 661.88, 'automação. Desenvolvo interfaces e serviços de backend, integro autenticação, bancos de dados e', 'REST APIs and automation tools. I develop user interfaces and backend services, integrate'),
+    (INK, False, 11.2, 35.0, 647.32, 'pagamentos e atuo com testes, depuração e publicação. Utilizo IA como apoio à implementação e', 'authentication, databases and payments, and work on testing, debugging and deployment. I use AI'),
+    (INK, False, 11.2, 35.0, 632.76, 'revisão de código.', 'tools to support implementation and code review.'),
+    (TEAL, True, 13.0, 35.0, 603.2, 'Competências técnicas', 'Technical Skills'),
+    (INK, False, 11.2, 35.0, 583.64, 'Linguagens: TypeScript, JavaScript, Python, SQL', 'Languages: TypeScript, JavaScript, Python, SQL'),
+    (INK, False, 11.2, 35.0, 569.08, 'Frontend: React, Next.js, HTML, CSS, Tailwind CSS', 'Frontend: React, Next.js, HTML, CSS, Tailwind CSS'),
+    (INK, False, 11.2, 35.0, 554.52, 'Backend e dados: Node.js, APIs REST, PostgreSQL, Supabase, SQLite, Cloudflare Workers', 'Backend & data: Node.js, REST APIs, PostgreSQL, Supabase, SQLite, Cloudflare Workers'),
+    (INK, False, 11.2, 35.0, 539.96, 'Qualidade e entrega: Playwright, unittest, testes unitários e de integração, Git, GitHub Actions, CI/CD,', 'Quality & delivery: Playwright, unittest, unit and integration testing, Git, GitHub Actions, CI/CD, Docker'),
+    (INK, False, 11.2, 35.0, 525.4, 'Docker Compose, Vercel', 'Compose, Vercel'),
+    (INK, False, 11.2, 35.0, 510.84, 'Mobile: Android, Gradle', 'Mobile: Android, Gradle'),
+    (TEAL, True, 13.0, 35.0, 481.28, 'Projetos principais', 'Featured Projects'),
+    (TEAL, True, 11.2, 35.0, 457.72, 'Meu Ritmo | SaaS · 2026 · meuritmo.net', 'Meu Ritmo | SaaS · 2026 · meuritmo.net'),
+    (TEAL, False, 11.2, 35.0, 443.16, '•', '•'),
+    (INK, False, 11.2, 47.0, 443.16, 'Desenvolvi e publiquei uma plataforma de organização pessoal e finanças com React, TypeScript,', 'Built and released a personal planning and finance platform using React, TypeScript, Next.js,'),
+    (INK, False, 11.2, 47.0, 428.6, 'Next.js, Supabase e Cloudflare.', 'Supabase and Cloudflare.'),
+    (TEAL, False, 11.2, 35.0, 414.04, '•', '•'),
+    (INK, False, 11.2, 47.0, 414.04, 'Implementei autenticação, controle de acesso, pagamentos Pix via Asaas, agenda, rotinas e gestão', 'Implemented authentication, access control, Asaas Pix payments, scheduling, routines and'),
+    (INK, False, 11.2, 47.0, 399.48, 'financeira.', 'financial management.'),
+    (TEAL, False, 11.2, 35.0, 384.92, '•', '•'),
+    (INK, False, 11.2, 47.0, 384.92, 'CI documentada: 392 testes Node.js e 12 testes Playwright aprovados.', 'Documented CI results: 392 Node.js tests and 12 Playwright tests passed.'),
+    (TEAL, True, 11.2, 35.0, 363.36, 'Meu Ritmo App | Android · 2026', 'Meu Ritmo App | Android · 2026'),
+    (TEAL, False, 11.2, 35.0, 348.8, '•', '•'),
+    (INK, False, 11.2, 47.0, 348.8, 'Desenvolvi e publiquei o aplicativo complementar com alarmes nativos e notas offline; mantive', 'Built and released the companion Android app with native alarms and offline notes; maintained APK'),
+    (INK, False, 11.2, 47.0, 334.24, 'versões APK e corrigi falhas de interface e notificações.', 'releases and resolved UI and notification issues.'),
+    (TEAL, True, 11.2, 35.0, 312.68, 'SearchJobs | Plataforma web beta · 2026', 'SearchJobs | Beta web platform · 2026'),
+    (TEAL, False, 11.2, 35.0, 298.12, '•', '•'),
+    (INK, False, 11.2, 47.0, 298.12, 'Desenvolvi um radar global de vagas e cursos com integração de fontes externas, indexação de', 'Developed a global job and course discovery platform integrating external sources, listing indexing,'),
+    (INK, False, 11.2, 47.0, 283.56, 'anúncios, filtros e interface multilíngue.', 'filters and a multilingual interface.'),
+    (TEAL, False, 11.2, 35.0, 269.0, '•', '•'),
+    (INK, False, 11.2, 47.0, 269.0, 'Implementei APIs em Python e JavaScript, revalidação de anúncios, automação de coleta e', 'Implemented Python and JavaScript APIs, listing revalidation, automated data collection and'),
+    (INK, False, 11.2, 47.0, 254.44, 'recursos de IA aplicada à descoberta.', 'AI-assisted discovery features.'),
+    (TEAL, True, 11.2, 35.0, 232.88, 'Outros projetos, demonstrações e evidências técnicas: justjao1.vercel.app', 'Additional projects, demos and engineering evidence: justjao1.vercel.app'),
+    (TEAL, True, 13.0, 35.0, 203.32, 'Formação acadêmica', 'Education'),
+    (INK, False, 11.2, 35.0, 183.76, 'PUC-Campinas | Engenharia de Software | Aprovado; ingresso previsto em 2027', 'PUC-Campinas | Software Engineering | Admitted; expected entry in 2027'),
+    (INK, False, 11.2, 35.0, 169.2, 'Ensino médio | Concluído em 2026', 'High school | Completed in 2026'),
+    (TEAL, True, 13.0, 35.0, 139.64, 'Idiomas', 'Languages'),
+    (INK, False, 11.2, 35.0, 120.08, 'Português: nativo | Inglês: intermediário (leitura e escrita mais desenvolvidas que conversação)', 'Portuguese: native | English: intermediate (reading and writing stronger than speaking)'),
+]
+
+LINKS = [
+    ((35, 716, 150, 730), "https://github.com/JustJao1"),
+    ((165, 716, 274, 730), "https://justjao1.vercel.app/"),
+    ((35, 454.72, 295, 468.72), "https://meuritmo.net/"),
+    ((35, 309.68, 270, 323.68), "https://searchjobs-global.vercel.app/"),
+    ((35, 229.88, 560, 243.88), "https://justjao1.vercel.app/"),
+]
+
+def build(language, filename):
+    c = canvas.Canvas(str(ROOT / filename), pagesize=(595, 842), invariant=1, pageCompression=0)
+    c.setTitle("João Victor da Silva | " + ("Currículo" if language == "PT" else "Resume"))
+    c.setAuthor("João Victor da Silva")
+    c.setFillColorRGB(*TEAL)
+    c.rect(35, 815, 525, 3, fill=1, stroke=0)
+    c.setFillColorRGB(*GOLD)
+    c.rect(35, 815, 44, 3, fill=1, stroke=0)
+    for color, bold, size, x, y, pt, en in ROWS:
+        c.setFillColorRGB(*color)
+        c.setFont("Helvetica-Bold" if bold else "Helvetica", size)
+        c.drawString(x, y, pt if language == "PT" else en)
+        if bold and size == 13:
+            c.setStrokeColorRGB(*RULE)
+            c.setLineWidth(0.5)
+            c.line(35, y - 4, 560, y - 4)
+    for rectangle, url in LINKS:
+        c.linkURL(url, rectangle, relative=0, thickness=0)
+    c.showPage()
+    c.save()
+
+if __name__ == "__main__":
+    build("PT", "Joao_Victor_Curriculo_PT.pdf")
+    build("EN", "Joao_Victor_Resume_EN.pdf")

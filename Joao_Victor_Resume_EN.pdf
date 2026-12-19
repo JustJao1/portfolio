@@ -1,106 +1,270 @@
-%PDF-1.4
+%PDF-1.3
+%“Œ‹ž ReportLab Generated PDF document (opensource)
 1 0 obj
-<< /Type /Catalog /Pages 2 0 R >>
+<<
+/F1 2 0 R /F2 3 0 R
+>>
 endobj
 2 0 obj
-<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+<<
+/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
+>>
 endobj
 3 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R /Annots [7 0 R 8 0 R 9 0 R 10 0 R 11 0 R] >>
+<<
+/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
+>>
 endobj
 4 0 obj
-<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+<<
+/A <<
+/S /URI /Type /Action /URI (https://github.com/JustJao1)
+>> /Border [ 0 0 0 ] /Rect [ 35 716 150 730 ] /Subtype /Link /Type /Annot
+>>
 endobj
 5 0 obj
-<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+<<
+/A <<
+/S /URI /Type /Action /URI (https://justjao1.vercel.app/)
+>> /Border [ 0 0 0 ] /Rect [ 165 716 274 730 ] /Subtype /Link /Type /Annot
+>>
 endobj
 6 0 obj
-<< /Length 5237 >>
-stream
-0.09 0.27 0.30 rg 35 815 525 3 re f 0.70 0.58 0.34 rg 35 815 44 3 re f
-0.09 0.27 0.30 rg BT /F2 26 Tf 1 0 0 1 35 790.00 Tm (Jo\343o Victor da Silva) Tj ET
-0.09 0.27 0.30 rg BT /F2 12.6 Tf 1 0 0 1 35 768.00 Tm (Junior Software Developer | Full Stack, Backend & Automation) Tj ET
-0.26 0.32 0.34 rg BT /F1 10.6 Tf 1 0 0 1 35 749.00 Tm (S\343o Carlos, SP, Brazil | Remote; on-site in S\343o Carlos and Campinas) Tj ET
-0.26 0.32 0.34 rg BT /F1 10.6 Tf 1 0 0 1 35 734.00 Tm (silva.joao.232334@gmail.com | +55 16 99169-0935) Tj ET
-0.09 0.27 0.30 rg BT /F1 10.6 Tf 1 0 0 1 35 719.00 Tm (github.com/JustJao1) Tj ET
-0.09 0.27 0.30 rg BT /F1 10.6 Tf 1 0 0 1 165 719.00 Tm (justjao1.vercel.app) Tj ET
-0.09 0.27 0.30 rg BT /F2 13 Tf 1 0 0 1 35 696.00 Tm (Professional Summary) Tj ET
-0.82 0.86 0.86 RG 0.5 w 35 692.00 m 560 692.00 l S
-0.13 0.18 0.20 rg BT /F1 11.2 Tf 1 0 0 1 35 676.44 Tm (Junior software developer with hands-on experience building web applications, SaaS products,) Tj ET
-0.13 0.18 0.20 rg BT /F1 11.2 Tf 1 0 0 1 35 661.88 Tm (REST APIs and automation tools. I develop user interfaces and backend services, integrate) Tj ET
-0.13 0.18 0.20 rg BT /F1 11.2 Tf 1 0 0 1 35 647.32 Tm (authentication, databases and payments, and work on testing, debugging and deployment. I use AI) Tj ET
-0.13 0.18 0.20 rg BT /F1 11.2 Tf 1 0 0 1 35 632.76 Tm (tools to support implementation and code review.) Tj ET
-0.09 0.27 0.30 rg BT /F2 13 Tf 1 0 0 1 35 603.20 Tm (Technical Skills) Tj ET
-0.82 0.86 0.86 RG 0.5 w 35 599.20 m 560 599.20 l S
-0.13 0.18 0.20 rg BT /F1 11.2 Tf 1 0 0 1 35 583.64 Tm (Languages: TypeScript, JavaScript, Python, SQL) Tj ET
-0.13 0.18 0.20 rg BT /F1 11.2 Tf 1 0 0 1 35 569.08 Tm (Frontend: React, Next.js, HTML, CSS, Tailwind CSS) Tj ET
-0.13 0.18 0.20 rg BT /F1 11.2 Tf 1 0 0 1 35 554.52 Tm (Backend & data: Node.js, REST APIs, PostgreSQL, Supabase, SQLite, Cloudflare Workers) Tj ET
-0.13 0.18 0.20 rg BT /F1 11.2 Tf 1 0 0 1 35 539.96 Tm (Quality & delivery: Playwright, unittest, unit and integration testing, Git, GitHub Actions, CI/CD, Docker) Tj ET
-0.13 0.18 0.20 rg BT /F1 11.2 Tf 1 0 0 1 35 525.40 Tm (Compose, Vercel) Tj ET
-0.13 0.18 0.20 rg BT /F1 11.2 Tf 1 0 0 1 35 510.84 Tm (Mobile: Android, Gradle) Tj ET
-0.09 0.27 0.30 rg BT /F2 13 Tf 1 0 0 1 35 481.28 Tm (Featured Projects) Tj ET
-0.82 0.86 0.86 RG 0.5 w 35 477.28 m 560 477.28 l S
-0.09 0.27 0.30 rg BT /F2 11.2 Tf 1 0 0 1 35 457.72 Tm (Meu Ritmo | SaaS \267 2026 \267 meuritmo.net) Tj ET
-0.09 0.27 0.30 rg BT /F1 11.2 Tf 1 0 0 1 35 443.16 Tm (\225) Tj ET
-0.13 0.18 0.20 rg BT /F1 11.2 Tf 1 0 0 1 47 443.16 Tm (Built and released a personal planning and finance platform using React, TypeScript, Next.js,) Tj ET
-0.13 0.18 0.20 rg BT /F1 11.2 Tf 1 0 0 1 47 428.60 Tm (Supabase and Cloudflare.) Tj ET
-0.09 0.27 0.30 rg BT /F1 11.2 Tf 1 0 0 1 35 414.04 Tm (\225) Tj ET
-0.13 0.18 0.20 rg BT /F1 11.2 Tf 1 0 0 1 47 414.04 Tm (Implemented authentication, access control, Asaas Pix payments, scheduling, routines and) Tj ET
-0.13 0.18 0.20 rg BT /F1 11.2 Tf 1 0 0 1 47 399.48 Tm (financial management.) Tj ET
-0.09 0.27 0.30 rg BT /F1 11.2 Tf 1 0 0 1 35 384.92 Tm (\225) Tj ET
-0.13 0.18 0.20 rg BT /F1 11.2 Tf 1 0 0 1 47 384.92 Tm (Documented CI results: 392 Node.js tests and 12 Playwright tests passed.) Tj ET
-0.09 0.27 0.30 rg BT /F2 11.2 Tf 1 0 0 1 35 363.36 Tm (Meu Ritmo App | Android \267 2026) Tj ET
-0.09 0.27 0.30 rg BT /F1 11.2 Tf 1 0 0 1 35 348.80 Tm (\225) Tj ET
-0.13 0.18 0.20 rg BT /F1 11.2 Tf 1 0 0 1 47 348.80 Tm (Built and released the companion Android app with native alarms and offline notes; maintained APK) Tj ET
-0.13 0.18 0.20 rg BT /F1 11.2 Tf 1 0 0 1 47 334.24 Tm (releases and resolved UI and notification issues.) Tj ET
-0.09 0.27 0.30 rg BT /F2 11.2 Tf 1 0 0 1 35 312.68 Tm (SearchJobs | Beta web platform \267 2026) Tj ET
-0.09 0.27 0.30 rg BT /F1 11.2 Tf 1 0 0 1 35 298.12 Tm (\225) Tj ET
-0.13 0.18 0.20 rg BT /F1 11.2 Tf 1 0 0 1 47 298.12 Tm (Developed a global job and course discovery platform integrating external sources, listing indexing,) Tj ET
-0.13 0.18 0.20 rg BT /F1 11.2 Tf 1 0 0 1 47 283.56 Tm (filters and a multilingual interface.) Tj ET
-0.09 0.27 0.30 rg BT /F1 11.2 Tf 1 0 0 1 35 269.00 Tm (\225) Tj ET
-0.13 0.18 0.20 rg BT /F1 11.2 Tf 1 0 0 1 47 269.00 Tm (Implemented Python and JavaScript APIs, listing revalidation, automated data collection and) Tj ET
-0.13 0.18 0.20 rg BT /F1 11.2 Tf 1 0 0 1 47 254.44 Tm (AI-assisted discovery features.) Tj ET
-0.09 0.27 0.30 rg BT /F2 11.2 Tf 1 0 0 1 35 232.88 Tm (Additional projects, demos and engineering evidence: justjao1.vercel.app) Tj ET
-0.09 0.27 0.30 rg BT /F2 13 Tf 1 0 0 1 35 203.32 Tm (Education) Tj ET
-0.82 0.86 0.86 RG 0.5 w 35 199.32 m 560 199.32 l S
-0.13 0.18 0.20 rg BT /F1 11.2 Tf 1 0 0 1 35 183.76 Tm (PUC-Campinas | Software Engineering | Admitted; expected entry in 2027) Tj ET
-0.13 0.18 0.20 rg BT /F1 11.2 Tf 1 0 0 1 35 169.20 Tm (High school | Final year; expected completion in 2026) Tj ET
-0.09 0.27 0.30 rg BT /F2 13 Tf 1 0 0 1 35 139.64 Tm (Languages) Tj ET
-0.82 0.86 0.86 RG 0.5 w 35 135.64 m 560 135.64 l S
-0.13 0.18 0.20 rg BT /F1 11.2 Tf 1 0 0 1 35 120.08 Tm (Portuguese: native | English: intermediate \(reading and writing stronger than speaking\)) Tj ET
-endstream
+<<
+/A <<
+/S /URI /Type /Action /URI (https://meuritmo.net/)
+>> /Border [ 0 0 0 ] /Rect [ 35 454.72 295 468.72 ] /Subtype /Link /Type /Annot
+>>
 endobj
 7 0 obj
-<< /Type /Annot /Subtype /Link /Rect [35 716 150 730] /Border [0 0 0] /A << /S /URI /URI (https://github.com/JustJao1) >> >>
+<<
+/A <<
+/S /URI /Type /Action /URI (https://searchjobs-global.vercel.app/)
+>> /Border [ 0 0 0 ] /Rect [ 35 309.68 270 323.68 ] /Subtype /Link /Type /Annot
+>>
 endobj
 8 0 obj
-<< /Type /Annot /Subtype /Link /Rect [165 716 274 730] /Border [0 0 0] /A << /S /URI /URI (https://justjao1.vercel.app/) >> >>
+<<
+/A <<
+/S /URI /Type /Action /URI (https://justjao1.vercel.app/)
+>> /Border [ 0 0 0 ] /Rect [ 35 229.88 560 243.88 ] /Subtype /Link /Type /Annot
+>>
 endobj
 9 0 obj
-<< /Type /Annot /Subtype /Link /Rect [35 454.72000000000054 295 468.72000000000054] /Border [0 0 0] /A << /S /URI /URI (https://meuritmo.net/) >> >>
+<<
+/Annots [ 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R ] /Contents 13 0 R /MediaBox [ 0 0 595 842 ] /Parent 12 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 
+  /Trans <<
+
+>> /Type /Page
+>>
 endobj
 10 0 obj
-<< /Type /Annot /Subtype /Link /Rect [35 309.6800000000005 270 323.6800000000005] /Border [0 0 0] /A << /S /URI /URI (https://searchjobs-global.vercel.app/) >> >>
+<<
+/PageMode /UseNone /Pages 12 0 R /Type /Catalog
+>>
 endobj
 11 0 obj
-<< /Type /Annot /Subtype /Link /Rect [35 229.8800000000005 560 243.8800000000005] /Border [0 0 0] /A << /S /URI /URI (https://justjao1.vercel.app/) >> >>
+<<
+/Author (Jo\343o Victor da Silva) /CreationDate (D:20000101000000+00'00') /Creator (anonymous) /Keywords () /ModDate (D:20000101000000+00'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+  /Subject (unspecified) /Title (Jo\343o Victor da Silva | Resume) /Trapped /False
+>>
+endobj
+12 0 obj
+<<
+/Count 1 /Kids [ 9 0 R ] /Type /Pages
+>>
+endobj
+13 0 obj
+<<
+/Length 5830
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+.09 .27 .3 rg
+n 35 815 525 3 re f*
+.7 .58 .34 rg
+n 35 815 44 3 re f*
+.09 .27 .3 rg
+BT /F2 26 Tf 31.2 TL ET
+BT 1 0 0 1 35 790 Tm (Jo\343o Victor da Silva) Tj T* ET
+.09 .27 .3 rg
+BT /F2 12.6 Tf 15.12 TL ET
+BT 1 0 0 1 35 768 Tm (Junior Software Developer | Full Stack, Backend & Automation) Tj T* ET
+.26 .32 .34 rg
+BT /F1 10.6 Tf 12.72 TL ET
+BT 1 0 0 1 35 749 Tm (S\343o Carlos, SP, Brazil | Remote; on-site in S\343o Carlos and Campinas) Tj T* ET
+.26 .32 .34 rg
+BT /F1 10.6 Tf 12.72 TL ET
+BT 1 0 0 1 35 734 Tm (silva.joao.232334@gmail.com | +55 16 99169-0935) Tj T* ET
+.09 .27 .3 rg
+BT /F1 10.6 Tf 12.72 TL ET
+BT 1 0 0 1 35 719 Tm (github.com/JustJao1) Tj T* ET
+.09 .27 .3 rg
+BT /F1 10.6 Tf 12.72 TL ET
+BT 1 0 0 1 165 719 Tm (justjao1.vercel.app) Tj T* ET
+.09 .27 .3 rg
+BT /F2 13 Tf 15.6 TL ET
+BT 1 0 0 1 35 696 Tm (Professional Summary) Tj T* ET
+.82 .86 .86 RG
+.5 w
+n 35 692 m 560 692 l S
+.13 .18 .2 rg
+BT /F1 11.2 Tf 13.44 TL ET
+BT 1 0 0 1 35 676.44 Tm (Junior software developer with hands-on experience building web applications, SaaS products,) Tj T* ET
+.13 .18 .2 rg
+BT /F1 11.2 Tf 13.44 TL ET
+BT 1 0 0 1 35 661.88 Tm (REST APIs and automation tools. I develop user interfaces and backend services, integrate) Tj T* ET
+.13 .18 .2 rg
+BT /F1 11.2 Tf 13.44 TL ET
+BT 1 0 0 1 35 647.32 Tm (authentication, databases and payments, and work on testing, debugging and deployment. I use AI) Tj T* ET
+.13 .18 .2 rg
+BT /F1 11.2 Tf 13.44 TL ET
+BT 1 0 0 1 35 632.76 Tm (tools to support implementation and code review.) Tj T* ET
+.09 .27 .3 rg
+BT /F2 13 Tf 15.6 TL ET
+BT 1 0 0 1 35 603.2 Tm (Technical Skills) Tj T* ET
+.82 .86 .86 RG
+.5 w
+n 35 599.2 m 560 599.2 l S
+.13 .18 .2 rg
+BT /F1 11.2 Tf 13.44 TL ET
+BT 1 0 0 1 35 583.64 Tm (Languages: TypeScript, JavaScript, Python, SQL) Tj T* ET
+.13 .18 .2 rg
+BT /F1 11.2 Tf 13.44 TL ET
+BT 1 0 0 1 35 569.08 Tm (Frontend: React, Next.js, HTML, CSS, Tailwind CSS) Tj T* ET
+.13 .18 .2 rg
+BT /F1 11.2 Tf 13.44 TL ET
+BT 1 0 0 1 35 554.52 Tm (Backend & data: Node.js, REST APIs, PostgreSQL, Supabase, SQLite, Cloudflare Workers) Tj T* ET
+.13 .18 .2 rg
+BT /F1 11.2 Tf 13.44 TL ET
+BT 1 0 0 1 35 539.96 Tm (Quality & delivery: Playwright, unittest, unit and integration testing, Git, GitHub Actions, CI/CD, Docker) Tj T* ET
+.13 .18 .2 rg
+BT /F1 11.2 Tf 13.44 TL ET
+BT 1 0 0 1 35 525.4 Tm (Compose, Vercel) Tj T* ET
+.13 .18 .2 rg
+BT /F1 11.2 Tf 13.44 TL ET
+BT 1 0 0 1 35 510.84 Tm (Mobile: Android, Gradle) Tj T* ET
+.09 .27 .3 rg
+BT /F2 13 Tf 15.6 TL ET
+BT 1 0 0 1 35 481.28 Tm (Featured Projects) Tj T* ET
+.82 .86 .86 RG
+.5 w
+n 35 477.28 m 560 477.28 l S
+.09 .27 .3 rg
+BT /F2 11.2 Tf 13.44 TL ET
+BT 1 0 0 1 35 457.72 Tm (Meu Ritmo | SaaS \267 2026 \267 meuritmo.net) Tj T* ET
+.09 .27 .3 rg
+BT /F1 11.2 Tf 13.44 TL ET
+BT 1 0 0 1 35 443.16 Tm (\177) Tj T* ET
+.13 .18 .2 rg
+BT /F1 11.2 Tf 13.44 TL ET
+BT 1 0 0 1 47 443.16 Tm (Built and released a personal planning and finance platform using React, TypeScript, Next.js,) Tj T* ET
+.13 .18 .2 rg
+BT /F1 11.2 Tf 13.44 TL ET
+BT 1 0 0 1 47 428.6 Tm (Supabase and Cloudflare.) Tj T* ET
+.09 .27 .3 rg
+BT /F1 11.2 Tf 13.44 TL ET
+BT 1 0 0 1 35 414.04 Tm (\177) Tj T* ET
+.13 .18 .2 rg
+BT /F1 11.2 Tf 13.44 TL ET
+BT 1 0 0 1 47 414.04 Tm (Implemented authentication, access control, Asaas Pix payments, scheduling, routines and) Tj T* ET
+.13 .18 .2 rg
+BT /F1 11.2 Tf 13.44 TL ET
+BT 1 0 0 1 47 399.48 Tm (financial management.) Tj T* ET
+.09 .27 .3 rg
+BT /F1 11.2 Tf 13.44 TL ET
+BT 1 0 0 1 35 384.92 Tm (\177) Tj T* ET
+.13 .18 .2 rg
+BT /F1 11.2 Tf 13.44 TL ET
+BT 1 0 0 1 47 384.92 Tm (Documented CI results: 392 Node.js tests and 12 Playwright tests passed.) Tj T* ET
+.09 .27 .3 rg
+BT /F2 11.2 Tf 13.44 TL ET
+BT 1 0 0 1 35 363.36 Tm (Meu Ritmo App | Android \267 2026) Tj T* ET
+.09 .27 .3 rg
+BT /F1 11.2 Tf 13.44 TL ET
+BT 1 0 0 1 35 348.8 Tm (\177) Tj T* ET
+.13 .18 .2 rg
+BT /F1 11.2 Tf 13.44 TL ET
+BT 1 0 0 1 47 348.8 Tm (Built and released the companion Android app with native alarms and offline notes; maintained APK) Tj T* ET
+.13 .18 .2 rg
+BT /F1 11.2 Tf 13.44 TL ET
+BT 1 0 0 1 47 334.24 Tm (releases and resolved UI and notification issues.) Tj T* ET
+.09 .27 .3 rg
+BT /F2 11.2 Tf 13.44 TL ET
+BT 1 0 0 1 35 312.68 Tm (SearchJobs | Beta web platform \267 2026) Tj T* ET
+.09 .27 .3 rg
+BT /F1 11.2 Tf 13.44 TL ET
+BT 1 0 0 1 35 298.12 Tm (\177) Tj T* ET
+.13 .18 .2 rg
+BT /F1 11.2 Tf 13.44 TL ET
+BT 1 0 0 1 47 298.12 Tm (Developed a global job and course discovery platform integrating external sources, listing indexing,) Tj T* ET
+.13 .18 .2 rg
+BT /F1 11.2 Tf 13.44 TL ET
+BT 1 0 0 1 47 283.56 Tm (filters and a multilingual interface.) Tj T* ET
+.09 .27 .3 rg
+BT /F1 11.2 Tf 13.44 TL ET
+BT 1 0 0 1 35 269 Tm (\177) Tj T* ET
+.13 .18 .2 rg
+BT /F1 11.2 Tf 13.44 TL ET
+BT 1 0 0 1 47 269 Tm (Implemented Python and JavaScript APIs, listing revalidation, automated data collection and) Tj T* ET
+.13 .18 .2 rg
+BT /F1 11.2 Tf 13.44 TL ET
+BT 1 0 0 1 47 254.44 Tm (AI-assisted discovery features.) Tj T* ET
+.09 .27 .3 rg
+BT /F2 11.2 Tf 13.44 TL ET
+BT 1 0 0 1 35 232.88 Tm (Additional projects, demos and engineering evidence: justjao1.vercel.app) Tj T* ET
+.09 .27 .3 rg
+BT /F2 13 Tf 15.6 TL ET
+BT 1 0 0 1 35 203.32 Tm (Education) Tj T* ET
+.82 .86 .86 RG
+.5 w
+n 35 199.32 m 560 199.32 l S
+.13 .18 .2 rg
+BT /F1 11.2 Tf 13.44 TL ET
+BT 1 0 0 1 35 183.76 Tm (PUC-Campinas | Software Engineering | Admitted; expected entry in 2027) Tj T* ET
+.13 .18 .2 rg
+BT /F1 11.2 Tf 13.44 TL ET
+BT 1 0 0 1 35 169.2 Tm (High school | Completed in 2026) Tj T* ET
+.09 .27 .3 rg
+BT /F2 13 Tf 15.6 TL ET
+BT 1 0 0 1 35 139.64 Tm (Languages) Tj T* ET
+.82 .86 .86 RG
+.5 w
+n 35 135.64 m 560 135.64 l S
+.13 .18 .2 rg
+BT /F1 11.2 Tf 13.44 TL ET
+BT 1 0 0 1 35 120.08 Tm (Portuguese: native | English: intermediate \(reading and writing stronger than speaking\)) Tj T* ET
+ 
+endstream
 endobj
 xref
-0 12
+0 14
 0000000000 65535 f 
-0000000009 00000 n 
-0000000058 00000 n 
-0000000115 00000 n 
-0000000293 00000 n 
-0000000390 00000 n 
-0000000492 00000 n 
-0000005780 00000 n 
-0000005920 00000 n 
-0000006062 00000 n 
-0000006226 00000 n 
-0000006405 00000 n 
+0000000061 00000 n 
+0000000102 00000 n 
+0000000209 00000 n 
+0000000321 00000 n 
+0000000479 00000 n 
+0000000639 00000 n 
+0000000797 00000 n 
+0000000971 00000 n 
+0000001136 00000 n 
+0000001373 00000 n 
+0000001443 00000 n 
+0000001743 00000 n 
+0000001803 00000 n 
 trailer
-<< /Size 12 /Root 1 0 R >>
+<<
+/ID 
+[<139c225cc22a9c12997446856f876f6a><139c225cc22a9c12997446856f876f6a>]
+% ReportLab generated PDF document -- digest (opensource)
+
+/Info 11 0 R
+/Root 10 0 R
+/Size 14
+>>
 startxref
-6575
+7685
 %%EOF
